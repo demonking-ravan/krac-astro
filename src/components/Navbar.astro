@@ -1,0 +1,258 @@
+---
+---
+<header class="sticky top-0 z-40 bg-[#FBFBF9]/95 backdrop-blur-md border-b border-cream-300 transition-all duration-200">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 sm:h-20 flex items-center justify-between gap-4">
+
+    <!-- Logo Branding -->
+    <a href="#" class="flex items-center gap-2.5 sm:gap-3 group shrink-0" aria-label="KRAC Homepage">
+      <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-deepnavy-850 flex items-center justify-center text-white font-serif font-bold text-base sm:text-lg shadow-sm group-hover:bg-deepnavy-900 transition">
+        K
+      </div>
+      <div class="leading-none">
+        <span class="font-sans font-extrabold tracking-tight text-base sm:text-lg text-ink-900 block leading-tight">KAUTILYA</span>
+        <span class="text-[9px] sm:text-[10px] uppercase font-mono tracking-[0.18em] sm:tracking-[0.2em] text-ink-500 font-medium block">Research & Consulting</span>
+      </div>
+    </a>
+
+    <!-- Desktop Navigation Links -->
+    <nav class="hidden lg:flex items-center gap-6 xl:gap-8 text-[13px] xl:text-[13.5px] font-medium text-ink-600">
+      <a href="#about" class="hover:text-ink-900 transition-colors py-1">
+        <span data-lang="en">About Us</span>
+        <span data-lang="hi" class="font-hindi">हमारे बारे में</span>
+      </a>
+      <a href="#services" class="hover:text-ink-900 transition-colors py-1">
+        <span data-lang="en">Capabilities</span>
+        <span data-lang="hi" class="font-hindi">प्रमुख सेवाएँ</span>
+      </a>
+      <a href="#expertise" class="hover:text-ink-900 transition-colors py-1">
+        <span data-lang="en">Expertise</span>
+        <span data-lang="hi" class="font-hindi">विशेषज्ञता</span>
+      </a>
+      <a href="#methodology" class="hover:text-ink-900 transition-colors py-1">
+        <span data-lang="en">Methodology</span>
+        <span data-lang="hi" class="font-hindi">कार्यप्रणाली</span>
+      </a>
+      <a href="#projects" class="hover:text-ink-900 transition-colors py-1">
+        <span data-lang="en">Projects</span>
+        <span data-lang="hi" class="font-hindi">परियोजनाएं</span>
+      </a>
+      <a href="#careers" class="hover:text-ink-900 transition-colors py-1 flex items-center gap-1.5">
+        <span data-lang="en">Careers</span>
+        <span data-lang="hi" class="font-hindi">करियर</span>
+        <span class="px-1.5 py-0.5 rounded-full text-[10px] font-semibold bg-sage-100 text-sage-800 border border-sage-200">Hiring</span>
+      </a>
+      <a href="#contact" class="hover:text-ink-900 transition-colors py-1">
+        <span data-lang="en">Contact</span>
+        <span data-lang="hi" class="font-hindi">संपर्क</span>
+      </a>
+    </nav>
+
+    <!-- Right Controls: Language Switcher + Desktop CTAs + Mobile Hamburger -->
+    <div class="flex items-center gap-2 sm:gap-3">
+      
+      <!-- Bilingual Toggle Button -->
+      <button
+        id="lang-toggle-btn"
+        type="button"
+        class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-cream-300 bg-white hover:bg-cream-100 text-xs font-semibold text-ink-700 transition shadow-2xs"
+        aria-label="Toggle language English or Hindi"
+        title="Toggle English / Hindi"
+      >
+        <i data-lucide="languages" class="w-3.5 h-3.5 text-sage-700"></i>
+        <span id="lang-btn-text">हिन्दी</span>
+      </button>
+
+      <!-- Desktop Contact CTA -->
+      <div class="hidden sm:flex items-center gap-2.5">
+        <a
+          href="tel:7900595639"
+          class="hidden md:flex text-xs font-mono text-ink-600 hover:text-ink-900 items-center gap-1.5 px-3 py-2 rounded-lg hover:bg-cream-200 transition"
+          aria-label="Call KRAC office"
+        >
+          <i data-lucide="phone-call" class="w-3.5 h-3.5 text-sage-700"></i>
+          <span>7900595639</span>
+        </a>
+        <a
+          href="#contact"
+          class="px-4 sm:px-5 py-2 sm:py-2.5 rounded-lg bg-deepnavy-850 hover:bg-deepnavy-900 text-white font-medium text-xs sm:text-sm tracking-wide transition shadow-sm flex items-center gap-2 shrink-0"
+        >
+          <span data-lang="en">Connect With Us</span>
+          <span data-lang="hi" class="font-hindi">संपर्क करें</span>
+          <i data-lucide="arrow-right" class="w-3.5 h-3.5 sm:w-4 sm:h-4"></i>
+        </a>
+      </div>
+
+      <!-- Mobile Menu Toggle Button -->
+      <button
+        id="mobile-menu-btn"
+        class="lg:hidden p-2 rounded-lg border border-cream-300 text-ink-800 hover:bg-cream-200 transition flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-sage-500/50"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        <i data-lucide="menu" id="menu-icon-bars" class="w-5 h-5 block"></i>
+        <i data-lucide="x" id="menu-icon-close" class="w-5 h-5 hidden"></i>
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- Mobile Drawer Backdrop & Menu -->
+  <div
+    id="mobile-menu-backdrop"
+    class="fixed inset-0 top-[calc(4.5rem+33px)] sm:top-20 bg-ink-900/30 backdrop-blur-xs z-30 hidden lg:hidden transition-opacity"
+  ></div>
+
+  <div
+    id="mobile-menu"
+    class="hidden lg:hidden border-b border-cream-300 bg-[#FBFBF9] px-5 py-6 shadow-xl transition-all duration-200 max-h-[calc(100vh-5rem)] overflow-y-auto"
+  >
+    <div class="space-y-3.5">
+      <a href="#about" class="mobile-nav-link flex items-center justify-between text-base font-medium text-ink-800 hover:text-sage-800 py-2 border-b border-cream-200">
+        <span data-lang="en">About KRAC</span>
+        <span data-lang="hi" class="font-hindi">हमारे बारे में</span>
+        <i data-lucide="chevron-right" class="w-4 h-4 text-ink-400"></i>
+      </a>
+      <a href="#services" class="mobile-nav-link flex items-center justify-between text-base font-medium text-ink-800 hover:text-sage-800 py-2 border-b border-cream-200">
+        <span data-lang="en">Capabilities & Services</span>
+        <span data-lang="hi" class="font-hindi">प्रमुख सेवाएँ</span>
+        <i data-lucide="chevron-right" class="w-4 h-4 text-ink-400"></i>
+      </a>
+      <a href="#why-choose-us" class="mobile-nav-link flex items-center justify-between text-base font-medium text-ink-800 hover:text-sage-800 py-2 border-b border-cream-200">
+        <span data-lang="en">Why Choose KRAC?</span>
+        <span data-lang="hi" class="font-hindi">हमें क्यों चुनें?</span>
+        <i data-lucide="chevron-right" class="w-4 h-4 text-ink-400"></i>
+      </a>
+      <a href="#expertise" class="mobile-nav-link flex items-center justify-between text-base font-medium text-ink-800 hover:text-sage-800 py-2 border-b border-cream-200">
+        <span data-lang="en">Domains of Expertise</span>
+        <span data-lang="hi" class="font-hindi">विशेषज्ञता क्षेत्र</span>
+        <i data-lucide="chevron-right" class="w-4 h-4 text-ink-400"></i>
+      </a>
+      <a href="#methodology" class="mobile-nav-link flex items-center justify-between text-base font-medium text-ink-800 hover:text-sage-800 py-2 border-b border-cream-200">
+        <span data-lang="en">Our Methodology</span>
+        <span data-lang="hi" class="font-hindi">कार्यप्रणाली</span>
+        <i data-lucide="chevron-right" class="w-4 h-4 text-ink-400"></i>
+      </a>
+      <a href="#projects" class="mobile-nav-link flex items-center justify-between text-base font-medium text-ink-800 hover:text-sage-800 py-2 border-b border-cream-200">
+        <span data-lang="en">Projects & Track Record</span>
+        <span data-lang="hi" class="font-hindi">अनुभव एवं परियोजनाएं</span>
+        <i data-lucide="chevron-right" class="w-4 h-4 text-ink-400"></i>
+      </a>
+      <a href="#careers" class="mobile-nav-link flex items-center justify-between text-base font-medium text-ink-800 hover:text-sage-800 py-2 border-b border-cream-200">
+        <div class="flex items-center gap-2">
+          <span data-lang="en">Careers & Network</span>
+          <span data-lang="hi" class="font-hindi">करियर एवं नेटवर्क</span>
+          <span class="text-xs bg-sage-100 text-sage-800 font-semibold px-2 py-0.5 rounded-full border border-sage-200">13 Roles</span>
+        </div>
+        <i data-lucide="chevron-right" class="w-4 h-4 text-ink-400"></i>
+      </a>
+    </div>
+
+    <!-- Mobile Menu Action Buttons -->
+    <div class="pt-6 mt-4 border-t border-cream-300 space-y-3">
+      <a
+        href="#contact"
+        class="mobile-nav-link w-full py-3 rounded-lg bg-deepnavy-850 text-white font-medium text-sm flex items-center justify-center gap-2 shadow-sm"
+      >
+        <span data-lang="en">Initiate Consultation</span>
+        <span data-lang="hi" class="font-hindi">परामर्श शुरू करें</span>
+        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+      </a>
+      <a
+        href="tel:7900595639"
+        class="w-full py-2.5 rounded-lg border border-cream-300 bg-white text-ink-800 font-mono text-xs flex items-center justify-center gap-2"
+      >
+        <i data-lucide="phone" class="w-3.5 h-3.5 text-sage-700"></i>
+        <span>Call: +91 7900595639</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<script is:inline>
+  // Mobile Menu Controller
+  const mobileBtn = document.getElementById('mobile-menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const mobileBackdrop = document.getElementById('mobile-menu-backdrop');
+  const iconBars = document.getElementById('menu-icon-bars');
+  const iconClose = document.getElementById('menu-icon-close');
+
+  function toggleMobileMenu(forceClose = false) {
+    const isCurrentlyOpen = !mobileMenu.classList.contains('hidden');
+    const shouldClose = forceClose || isCurrentlyOpen;
+
+    if (shouldClose) {
+      mobileMenu.classList.add('hidden');
+      mobileBackdrop.classList.add('hidden');
+      iconBars.classList.remove('hidden');
+      iconClose.classList.add('hidden');
+      mobileBtn.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    } else {
+      mobileMenu.classList.remove('hidden');
+      mobileBackdrop.classList.remove('hidden');
+      iconBars.classList.add('hidden');
+      iconClose.classList.remove('hidden');
+      mobileBtn.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    }
+    if (window.lucide) window.lucide.createIcons();
+  }
+
+  mobileBtn?.addEventListener('click', () => toggleMobileMenu());
+  mobileBackdrop?.addEventListener('click', () => toggleMobileMenu(true));
+
+  document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+    link.addEventListener('click', () => toggleMobileMenu(true));
+  });
+
+  // Language Switcher (EN <-> HI)
+  const langToggleBtn = document.getElementById('lang-toggle-btn');
+  const langBtnText = document.getElementById('lang-btn-text');
+
+  // Check saved language or default to en
+  const savedLang = localStorage.getItem('krac_lang') || 'en';
+  if (savedLang === 'hi') {
+    document.body.classList.add('lang-hi');
+    if (langBtnText) langBtnText.innerText = 'English';
+  }
+
+  langToggleBtn?.addEventListener('click', () => {
+    const isHindi = document.body.classList.toggle('lang-hi');
+    const newLang = isHindi ? 'hi' : 'en';
+    localStorage.setItem('krac_lang', newLang);
+    if (langBtnText) {
+      langBtnText.innerText = isHindi ? 'English' : 'हिन्दी';
+    }
+    if (window.lucide) window.lucide.createIcons();
+  });
+
+  // Scroll Spy for Desktop Navigation
+  const navLinks = document.querySelectorAll('nav a[href^="#"]');
+  const sections = Array.from(navLinks).map(link => {
+    const id = link.getAttribute('href')?.slice(1);
+    return id ? document.getElementById(id) : null;
+  }).filter(Boolean);
+
+  window.addEventListener('scroll', () => {
+    let currentId = '';
+    const scrollPos = window.scrollY + 120;
+
+    sections.forEach(sec => {
+      if (sec && sec.offsetTop <= scrollPos) {
+        currentId = sec.getAttribute('id') || '';
+      }
+    });
+
+    navLinks.forEach(link => {
+      if (link.getAttribute('href') === `#${currentId}`) {
+        link.classList.add('text-sage-800', 'font-semibold');
+        link.classList.remove('text-ink-600');
+      } else {
+        link.classList.remove('text-sage-800', 'font-semibold');
+        link.classList.add('text-ink-600');
+      }
+    });
+  }, { passive: true });
+</script>
+

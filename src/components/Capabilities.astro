@@ -1,0 +1,136 @@
+---
+import { servicesData, hindiContent } from '../data/websiteData';
+---
+
+<section id="services" class="py-16 sm:py-24 md:py-28 bg-[#FBFBF9]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- Section Header -->
+    <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sage-100 text-sage-800 text-[11px] font-semibold border border-sage-200 mb-3 sm:mb-4">
+        <span data-lang="en">Integrated Capabilities</span>
+        <span data-lang="hi" class="font-hindi">{hindiContent.capabilities.badge}</span>
+      </div>
+      <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl text-ink-900 tracking-tight leading-tight">
+        <span data-lang="en">
+          Comprehensive Consulting & <span class="italic text-sage-800">Research Solutions.</span>
+        </span>
+        <span data-lang="hi" class="font-hindi">
+          {hindiContent.capabilities.title}
+        </span>
+      </h2>
+      <p class="text-xs sm:text-sm md:text-base text-ink-600 mt-3 font-light max-w-2xl mx-auto">
+        From constituency assessments to large-scale ground deployment and digital war rooms across the nation.
+      </p>
+    </div>
+
+    <!-- 7 Pillars Responsive Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+
+      {servicesData.slice(0, 6).map((service) => (
+        <div class="card-clean rounded-xl p-5 sm:p-7 flex flex-col justify-between group">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-mono font-bold text-sage-700 bg-sage-100 px-2.5 py-1 rounded">
+                {service.num}
+              </span>
+              <div class="w-8 h-8 rounded-lg bg-cream-100 flex items-center justify-center text-ink-500 group-hover:text-sage-700 group-hover:bg-sage-50 transition">
+                <i data-lucide={service.icon} class="w-4 h-4"></i>
+              </div>
+            </div>
+
+            <h3 class="font-serif text-lg sm:text-xl text-ink-900 mb-2 leading-snug">
+              {service.title}
+            </h3>
+
+            <p class="text-xs text-ink-600 leading-relaxed font-light mb-4">
+              {service.summary}
+            </p>
+
+            <ul class="space-y-1.5 text-xs text-ink-700 font-light border-t border-cream-200 pt-3">
+              {service.deliverables.slice(0, 4).map((d) => (
+                <li class="flex items-start gap-2">
+                  <span class="text-sage-700 font-bold shrink-0">•</span>
+                  <span class="leading-relaxed">{d}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <button
+            type="button"
+            data-cap-id={service.id}
+            class="open-cap-modal-btn mt-6 pt-3 border-t border-cream-200 text-xs font-semibold text-sage-700 hover:text-sage-900 flex items-center justify-between transition group-hover:translate-x-0.5"
+          >
+            <span>View Complete Scope</span>
+            <i data-lucide="chevron-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+      ))}
+
+      <!-- 07 Highlight Card: Spans 2 cols on md, 3 cols on lg -->
+      {servicesData[6] && (
+        <div class="card-clean rounded-xl p-5 sm:p-7 bg-sage-50/70 border-sage-200/90 md:col-span-2 lg:col-span-3 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div class="max-w-3xl">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="text-xs font-mono font-bold text-sage-800 bg-sage-200 px-2.5 py-0.5 rounded">
+                07
+              </span>
+              <span class="text-xs font-semibold uppercase tracking-wider text-sage-700">
+                Specialized Hiring & Deployment
+              </span>
+            </div>
+
+            <h3 class="font-serif text-xl sm:text-2xl text-ink-900 mb-2">
+              {servicesData[6].title}
+            </h3>
+
+            <p class="text-xs sm:text-sm text-ink-700 leading-relaxed font-light mb-4">
+              {servicesData[6].summary} Deploying specialized research professionals, field investigators, survey executives and project teams across different regions of India with strict quality audits.
+            </p>
+
+            <!-- 4 Sub-boxes: responsive 2x2 on mobile, 4 columns on sm+ -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 text-xs text-ink-800 font-medium">
+              <div class="p-2.5 rounded-lg bg-white border border-sage-200/80 shadow-2xs">
+                <span class="block text-sage-800 font-bold">CATI Surveys</span>
+                <span class="text-[11px] text-ink-500 font-normal">Telephonic Polling</span>
+              </div>
+              <div class="p-2.5 rounded-lg bg-white border border-sage-200/80 shadow-2xs">
+                <span class="block text-sage-800 font-bold">CAPI Field Ops</span>
+                <span class="text-[11px] text-ink-500 font-normal">Tablet Personal Surveys</span>
+              </div>
+              <div class="p-2.5 rounded-lg bg-white border border-sage-200/80 shadow-2xs">
+                <span class="block text-sage-800 font-bold">Audit & QC</span>
+                <span class="text-[11px] text-ink-500 font-normal">GPS & Audio Verification</span>
+              </div>
+              <div class="p-2.5 rounded-lg bg-white border border-sage-200/80 shadow-2xs">
+                <span class="block text-sage-800 font-bold">Bilingual Teams</span>
+                <span class="text-[11px] text-ink-500 font-normal">Regional Linguistic Depth</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Actions -->
+          <div class="flex flex-col sm:flex-row lg:flex-col gap-2.5 sm:min-w-[200px] shrink-0">
+            <button
+              type="button"
+              data-cap-id="07"
+              class="open-cap-modal-btn px-5 py-3 rounded-lg bg-deepnavy-850 hover:bg-deepnavy-900 text-white font-medium text-xs text-center transition shadow-sm"
+            >
+              View Detailed Scope
+            </button>
+            <a
+              href="#careers"
+              class="px-5 py-3 rounded-lg bg-white hover:bg-cream-100 border border-cream-300 text-ink-800 font-medium text-xs text-center transition"
+            >
+              Join Manpower Network
+            </a>
+          </div>
+        </div>
+      )}
+
+    </div>
+
+  </div>
+</section>
+

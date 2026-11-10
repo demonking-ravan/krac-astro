@@ -1,11 +1,67 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import TopBar from '../components/TopBar.astro';
+import Navbar from '../components/Navbar.astro';
+import Hero from '../components/Hero.astro';
+import About from '../components/About.astro';
+import WhyChooseUs from '../components/WhyChooseUs.astro';
+import Capabilities from '../components/Capabilities.astro';
+import Expertise from '../components/Expertise.astro';
+import CtaBanner from '../components/CtaBanner.astro';
+import Methodology from '../components/Methodology.astro';
+import Projects from '../components/Projects.astro';
+import Careers from '../components/Careers.astro';
+import Contact from '../components/Contact.astro';
+import Footer from '../components/Footer.astro';
+import Modals from '../components/Modals.astro';
 ---
 
-<Layout>
-	<Welcome />
+<Layout
+  title="Kautilya Research & Consulting (KRAC) | Political Intelligence & Strategic Execution"
+  description="Kautilya Research & Consulting (KRAC) is a professional political consulting and research organisation delivering integrated solutions across political strategy, election management, statistical research, data analytics, media intelligence and grassroots operations across India."
+>
+  <!-- Top Notification Strip -->
+  <TopBar />
+
+  <!-- Sticky Navigation Header -->
+  <Navbar />
+
+  <!-- Main Landing Content -->
+  <main id="main-content">
+    <!-- Hero Section (Page 1) -->
+    <Hero />
+
+    <!-- About Us & Philosophy (Page 2) -->
+    <About />
+
+    <!-- Why Choose KRAC? (Page 1 - 8 Pillars) -->
+    <WhyChooseUs />
+
+    <!-- Core Capabilities (Page 3 - 7 Pillars) -->
+    <Capabilities />
+
+    <!-- Domains of Expertise (Page 4 - 6 Domains) -->
+    <Expertise />
+
+    <!-- Confidential Consultation CTA Strip -->
+    <CtaBanner />
+
+    <!-- Methodology & Structured Approach (Page 5) -->
+    <Methodology />
+
+    <!-- Projects & Track Record (Page 6) -->
+    <Projects />
+
+    <!-- Careers Portal & 13 Roles (Page 7) -->
+    <Careers />
+
+    <!-- Contact & Project Enquiry (Page 8) -->
+    <Contact />
+  </main>
+
+  <!-- Global Footer -->
+  <Footer />
+
+  <!-- Modals & Toast Controllers -->
+  <Modals />
 </Layout>

@@ -1,0 +1,64 @@
+---
+import { whyChooseUsData } from '../data/websiteData';
+
+const icons = [
+  'layers',
+  'line-chart',
+  'map-pin',
+  'shield-check',
+  'languages',
+  'users',
+  'activity',
+  'sliders'
+];
+---
+
+<section id="why-choose-us" class="py-16 sm:py-24 md:py-28 bg-[#F4F4EE]/50 border-t border-cream-300">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- Header -->
+    <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sage-100 text-sage-800 text-[11px] font-semibold border border-sage-200 mb-3 sm:mb-4">
+        <span data-lang="en">Why Choose KRAC?</span>
+        <span data-lang="hi" class="font-hindi">हमें क्यों चुनें?</span>
+      </div>
+      <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl text-ink-900 tracking-tight leading-tight">
+        <span data-lang="en">
+          Research-Led. Strategy-Driven. <br class="hidden sm:inline" />
+          <span class="italic text-sage-800">Execution-Focused.</span>
+        </span>
+        <span data-lang="hi" class="font-hindi">
+          शोध-आधारित। रणनीति-प्रेरित। <br class="hidden sm:inline" />
+          <span class="italic text-sage-800">क्रियान्वयन-केंद्रित।</span>
+        </span>
+      </h2>
+      <p class="text-xs sm:text-sm md:text-base text-ink-600 mt-3 font-light max-w-2xl mx-auto">
+        We bridge the gap between empirical grassroots data and decisive political leadership with institutional rigor.
+      </p>
+    </div>
+
+    <!-- 8 Distinct Points Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+      {whyChooseUsData.map((item, idx) => (
+        <div class="card-clean rounded-xl p-5 sm:p-6 bg-white flex flex-col justify-between">
+          <div>
+            <div class="w-9 h-9 rounded-lg bg-sage-50 text-sage-800 flex items-center justify-center mb-4">
+              <i data-lucide={icons[idx] || 'check'} class="w-4 h-4"></i>
+            </div>
+            <h3 class="font-serif text-base sm:text-lg text-ink-900 mb-2 font-medium leading-snug">
+              {item.title}
+            </h3>
+            <p class="text-xs text-ink-600 leading-relaxed font-light">
+              {item.desc}
+            </p>
+          </div>
+          <div class="pt-3 mt-4 border-t border-cream-200/80 text-[10px] font-mono text-sage-700 uppercase tracking-wider font-semibold">
+            Point 0{idx + 1}
+          </div>
+        </div>
+      ))}
+    </div>
+
+  </div>
+</section>
+
