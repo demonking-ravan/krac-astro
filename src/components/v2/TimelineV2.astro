@@ -1,0 +1,84 @@
+---
+import { methodologyData, hindiContent } from '../../data/websiteData';
+
+const icons = ['eye', 'search', 'bar-chart-2', 'compass', 'zap', 'check-circle-2'];
+---
+
+<!-- SECTION 3: HORIZONTAL CONNECTED METHODOLOGY TIMELINE -->
+<section id="v2-methodology" class="py-16 sm:py-24 bg-royal-50/60 border-y border-royal-100">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+      <span class="inline-block px-3.5 py-1 rounded-full bg-gold-400 text-slate-950 text-[11px] font-bold uppercase tracking-wider mb-3">
+        <span data-lang="en">Our Structured Methodology</span>
+        <span data-lang="hi" class="font-hindi">{hindiContent.approach.badge}</span>
+      </span>
+      <h2 class="font-sans font-extrabold text-3xl sm:text-4xl text-slate-900 tracking-tight">
+        <span data-lang="en">From Intelligence to <span class="text-royal-700">Electoral Impact</span></span>
+        <span data-lang="hi" class="font-hindi">{hindiContent.approach.title}</span>
+      </h2>
+      <p class="text-xs sm:text-sm text-slate-600 mt-2">
+        <span data-lang="en">Seamless integration of grassroots research, strategic planning, war-room analytics, and disciplined execution.</span>
+        <span data-lang="hi" class="font-hindi">जमीनी अनुसंधान, रणनीतिक योजना, वॉर रूम विश्लेषण और अनुशासित क्रियान्वयन का सहज समन्वय।</span>
+      </p>
+    </div>
+
+    <!-- Connected Milestone Timeline Bar (Desktop) -->
+    <div class="relative mb-12">
+      <div class="hidden lg:block absolute top-7 left-10 right-10 h-0.5 bg-royal-200 z-0"></div>
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 relative z-10">
+        {methodologyData.map((step, idx) => (
+          <div class="flex flex-col items-center text-center">
+            <div class={`w-14 h-14 rounded-2xl flex items-center justify-center shadow-md border-2 mb-3 transition-transform hover:-translate-y-1 ${idx % 2 === 0 ? 'bg-royal-700 text-white border-royal-800' : 'bg-gold-400 text-slate-950 border-gold-500'}`}>
+              <i data-lucide={icons[idx]} class="w-6 h-6"></i>
+            </div>
+            <span class="text-[10px] font-mono font-bold text-royal-700 uppercase">
+              <span data-lang="en">Step {step.step}</span>
+              <span data-lang="hi" class="font-hindi">चरण {step.step}</span>
+            </span>
+            <h3 class="text-xs sm:text-sm font-bold text-slate-900 mt-0.5">
+              <span data-lang="en">{step.title}</span>
+              <span data-lang="hi" class="font-hindi">{step.titleHi}</span>
+            </h3>
+          </div>
+        ))}
+      </div>
+    </div>
+
+    <!-- Detailed 6-Card Breakdown -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+      {methodologyData.map((step, idx) => (
+        <div class="card-campaign rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="px-2.5 py-1 rounded-md bg-royal-700 text-white text-[11px] font-mono font-bold">
+                <span data-lang="en">{step.step} / {step.code}</span>
+                <span data-lang="hi" class="font-hindi">{step.step} / {step.codeHi}</span>
+              </span>
+              <i data-lucide={icons[idx]} class="w-4 h-4 text-royal-600"></i>
+            </div>
+            <h4 class="font-bold text-base sm:text-lg text-slate-900 mb-2">
+              <span data-lang="en">{step.title}</span>
+              <span data-lang="hi" class="font-hindi">{step.titleHi}</span>
+            </h4>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              <span data-lang="en">{step.description}</span>
+              <span data-lang="hi" class="font-hindi">{step.descriptionHi}</span>
+            </p>
+          </div>
+          <div class="pt-3 border-t border-slate-100 flex items-center justify-between text-[11px] font-semibold">
+            <span class="text-slate-400">
+              <span data-lang="en">Deliverable:</span>
+              <span data-lang="hi" class="font-hindi">मुख्य परिणाम:</span>
+            </span>
+            <span class="text-royal-700">
+              <span data-lang="en">{step.keyAction}</span>
+              <span data-lang="hi" class="font-hindi">{step.keyActionHi}</span>
+            </span>
+          </div>
+        </div>
+      ))}
+    </div>
+
+  </div>
+</section>

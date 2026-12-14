@@ -1,0 +1,329 @@
+---
+import { projectsData, careerRolesData, whyWorkWithKRAC, hindiContent } from '../../data/websiteData';
+
+const benefitIcons = ['book-open', 'layers', 'map-pin', 'users', 'trending-up', 'compass'];
+---
+
+<!-- SECTION 6: EXECUTION EXPERIENCE / PROJECTS -->
+<section id="v2-projects" class="py-16 sm:py-24 bg-slate-50 border-b border-slate-200">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-10 gap-6">
+      <div class="max-w-2xl">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-gold-400 text-slate-950 text-[11px] font-bold uppercase tracking-wider mb-3">
+          <span data-lang="en">Execution Track Record</span>
+          <span data-lang="hi" class="font-hindi">परियोजना एवं क्रियान्वयन अनुभव</span>
+        </span>
+        <h2 class="font-sans font-extrabold text-3xl sm:text-4xl text-slate-900 tracking-tight">
+          <span data-lang="en">Research, Operations &amp; <span class="text-royal-700">Consulting Experience</span></span>
+          <span data-lang="hi" class="font-hindi">अनुसंधान, संचालन एवं <span class="text-royal-700">परामर्श अनुभव</span></span>
+        </h2>
+        <p class="text-xs sm:text-sm text-slate-600 mt-2">
+          <span data-lang="en">KRAC undertakes diverse consulting, research and operational assignments across different regions and sectors.</span>
+          <span data-lang="hi" class="font-hindi">KRAC विभिन्न राज्यों और क्षेत्रों में विविध राजनीतिक परामर्श, शोध एवं जमीनी संचालन परियोजनाओं का सफल निष्पादन करता है।</span>
+        </p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="flex items-center gap-1.5 p-1 bg-white border border-slate-200 rounded-xl overflow-x-auto no-scrollbar max-w-full shrink-0 shadow-2xs">
+        <button type="button" class="v2-proj-btn px-3 py-1.5 rounded-lg text-xs font-bold text-white bg-royal-700 transition whitespace-nowrap" data-filter="all">
+          <span data-lang="en">All Projects</span>
+          <span data-lang="hi" class="font-hindi">सभी परियोजनाएं</span>
+        </button>
+        <button type="button" class="v2-proj-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-royal-700 transition whitespace-nowrap" data-filter="surveys">
+          <span data-lang="en">Ground Surveys</span>
+          <span data-lang="hi" class="font-hindi">जमीनी सर्वे</span>
+        </button>
+        <button type="button" class="v2-proj-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-royal-700 transition whitespace-nowrap" data-filter="data">
+          <span data-lang="en">Data &amp; Intelligence</span>
+          <span data-lang="hi" class="font-hindi">डेटा एवं विश्लेषण</span>
+        </button>
+        <button type="button" class="v2-proj-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-royal-700 transition whitespace-nowrap" data-filter="manpower">
+          <span data-lang="en">Manpower</span>
+          <span data-lang="hi" class="font-hindi">मैनपावर</span>
+        </button>
+        <button type="button" class="v2-proj-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-royal-700 transition whitespace-nowrap" data-filter="campaign">
+          <span data-lang="en">War Rooms</span>
+          <span data-lang="hi" class="font-hindi">वॉर रूम</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+      {projectsData.map((project) => (
+        <div class="v2-proj-card card-campaign rounded-2xl p-6 flex flex-col justify-between" data-category={project.category}>
+          <div>
+            <div class="flex items-center justify-between text-[11px] font-mono mb-3 gap-2">
+              <span class="text-royal-700 font-bold uppercase truncate">
+                <span data-lang="en">{project.categoryLabel}</span>
+                <span data-lang="hi" class="font-hindi">{project.categoryLabelHi}</span>
+              </span>
+              <span class="px-2 py-0.5 rounded bg-royal-50 text-royal-800 border border-royal-100 text-[10px] font-semibold shrink-0">
+                <span data-lang="en">{project.scope}</span>
+                <span data-lang="hi" class="font-hindi">{project.scopeHi}</span>
+              </span>
+            </div>
+            <h3 class="font-bold text-base sm:text-lg text-slate-900 mb-2 leading-snug">
+              <span data-lang="en">{project.title}</span>
+              <span data-lang="hi" class="font-hindi">{project.titleHi}</span>
+            </h3>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              <span data-lang="en">{project.description}</span>
+              <span data-lang="hi" class="font-hindi">{project.descriptionHi}</span>
+            </p>
+          </div>
+          <div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-mono">
+            <span class="text-slate-800 font-bold">
+              <span data-lang="en">{project.metric}</span>
+              <span data-lang="hi" class="font-hindi">{project.metricHi}</span>
+            </span>
+            <span class="px-2.5 py-0.5 rounded-full bg-gold-100 text-slate-900 font-bold text-[10px] border border-gold-300 shrink-0">
+              <span data-lang="en">{project.status}</span>
+              <span data-lang="hi" class="font-hindi">{project.statusHi}</span>
+            </span>
+          </div>
+        </div>
+      ))}
+    </div>
+
+  </div>
+</section>
+
+<!-- SECTION 7: CAREERS PORTAL -->
+<section id="v2-careers" class="py-16 sm:py-24 bg-white border-b border-slate-200">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center max-w-3xl mx-auto mb-12">
+      <span class="inline-block px-3.5 py-1 rounded-full bg-gold-400 text-slate-950 text-[11px] font-bold uppercase tracking-wider mb-3">
+        <span data-lang="en">Careers at KRAC</span>
+        <span data-lang="hi" class="font-hindi">{hindiContent.careers.badge}</span>
+      </span>
+      <h2 class="font-sans font-extrabold text-3xl sm:text-4xl md:text-5xl text-slate-900 tracking-tight">
+        <span data-lang="en">Build Your Career With <span class="text-royal-700">KRAC</span></span>
+        <span data-lang="hi" class="font-hindi">{hindiContent.careers.title}</span>
+      </h2>
+      <p class="text-sm text-slate-700 font-semibold mt-2">
+        <span data-lang="en">Be Part of a Team That Turns Research into Action.</span>
+        <span data-lang="hi" class="font-hindi">{hindiContent.careers.subTitle}</span>
+      </p>
+      <p class="text-xs text-slate-600 mt-1 max-w-2xl mx-auto">
+        <span data-lang="en">We offer opportunities for individuals interested in political consulting, research, analytics, communication, technology and field operations.</span>
+        <span data-lang="hi" class="font-hindi">{hindiContent.careers.desc}</span>
+      </p>
+    </div>
+
+    <!-- Why Work With KRAC Benefits -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-12">
+      {whyWorkWithKRAC.map((b, idx) => (
+        <div class="p-5 rounded-2xl bg-royal-50/60 border border-royal-100 flex items-start gap-3.5">
+          <div class="w-9 h-9 rounded-xl bg-royal-700 text-white flex items-center justify-center shrink-0">
+            <i data-lucide={benefitIcons[idx] || 'check'} class="w-4 h-4"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-sm text-slate-900 mb-1">
+              <span data-lang="en">{b.title}</span>
+              <span data-lang="hi" class="font-hindi">{b.titleHi}</span>
+            </h3>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              <span data-lang="en">{b.desc}</span>
+              <span data-lang="hi" class="font-hindi">{b.descHi}</span>
+            </p>
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <!-- Search & Department Filters -->
+    <div class="card-campaign rounded-2xl p-4 sm:p-5 mb-8 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div class="relative w-full md:w-80 lg:w-96">
+        <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+        <input
+          type="text"
+          id="v2-job-search"
+          placeholder="Search roles (Consultant, Analyst, Field)..."
+          class="w-full pl-9 pr-4 py-2.5 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-900 focus:outline-none focus:border-royal-500"
+        />
+      </div>
+
+      <div class="flex items-center gap-1.5 w-full md:w-auto overflow-x-auto no-scrollbar pb-1 md:pb-0">
+        <button type="button" class="v2-job-dept-btn px-3 py-1.5 rounded-lg text-xs font-bold text-white bg-royal-700 transition whitespace-nowrap" data-dept="all">
+          <span data-lang="en">All Roles ({careerRolesData.length})</span>
+          <span data-lang="hi" class="font-hindi">सभी पद ({careerRolesData.length})</span>
+        </button>
+        <button type="button" class="v2-job-dept-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-royal-700 transition whitespace-nowrap" data-dept="Strategy">
+          <span data-lang="en">Strategy</span>
+          <span data-lang="hi" class="font-hindi">रणनीति</span>
+        </button>
+        <button type="button" class="v2-job-dept-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-royal-700 transition whitespace-nowrap" data-dept="Research">
+          <span data-lang="en">Research</span>
+          <span data-lang="hi" class="font-hindi">अनुसंधान</span>
+        </button>
+        <button type="button" class="v2-job-dept-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-royal-700 transition whitespace-nowrap" data-dept="Analytics">
+          <span data-lang="en">Analytics</span>
+          <span data-lang="hi" class="font-hindi">एनालिटिक्स</span>
+        </button>
+        <button type="button" class="v2-job-dept-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-royal-700 transition whitespace-nowrap" data-dept="Field">
+          <span data-lang="en">Field Ops</span>
+          <span data-lang="hi" class="font-hindi">फील्ड संचालन</span>
+        </button>
+        <button type="button" class="v2-job-dept-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-royal-700 transition whitespace-nowrap" data-dept="Media">
+          <span data-lang="en">Media</span>
+          <span data-lang="hi" class="font-hindi">मीडिया</span>
+        </button>
+        <button type="button" class="v2-job-dept-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-royal-700 transition whitespace-nowrap" data-dept="Management">
+          <span data-lang="en">Management</span>
+          <span data-lang="hi" class="font-hindi">प्रबंधन</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- 13 Roles Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+      {careerRolesData.map((job) => (
+        <div class="v2-job-card card-campaign rounded-2xl p-6 flex flex-col justify-between" data-dept={job.dept}>
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="px-2.5 py-0.5 rounded-full bg-royal-50 text-royal-700 border border-royal-200 text-[11px] font-bold">
+                <span data-lang="en">{job.deptLabel}</span>
+                <span data-lang="hi" class="font-hindi">{job.deptLabelHi}</span>
+              </span>
+              <span class="text-xs text-slate-500 font-medium">
+                <span data-lang="en">{job.type}</span>
+                <span data-lang="hi" class="font-hindi">{job.typeHi}</span>
+              </span>
+            </div>
+            <h3 class="font-bold text-base sm:text-lg text-slate-900 mb-1">
+              <span data-lang="en">{job.title}</span>
+              <span data-lang="hi" class="font-hindi">{job.titleHi}</span>
+            </h3>
+            <p class="text-xs text-slate-500 mb-3 flex items-center gap-1.5">
+              <i data-lucide="map-pin" class="w-3.5 h-3.5 text-royal-600 shrink-0"></i>
+              <span data-lang="en">{job.location}</span>
+              <span data-lang="hi" class="font-hindi">{job.locationHi}</span>
+            </p>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              <span data-lang="en">{job.description}</span>
+              <span data-lang="hi" class="font-hindi">{job.descriptionHi}</span>
+            </p>
+          </div>
+
+          <button
+            type="button"
+            class="open-apply-modal-btn w-full py-2.5 rounded-lg bg-royal-700 hover:bg-royal-800 text-white font-bold text-xs transition flex items-center justify-center gap-1.5"
+            data-role-title={job.title}
+            data-role-title-hi={job.titleHi}
+            data-role-dept={job.deptLabel}
+            data-role-dept-hi={job.deptLabelHi}
+          >
+            <span data-lang="en">Apply For Position</span>
+            <span data-lang="hi" class="font-hindi">आवेदन करें</span>
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-gold-300"></i>
+          </button>
+        </div>
+      ))}
+    </div>
+
+    <!-- General Pool Callout -->
+    <div class="mt-12 p-6 sm:p-8 rounded-2xl bg-gradient-to-r from-royal-800 to-royal-700 text-white text-center max-w-3xl mx-auto shadow-xl">
+      <h3 class="font-extrabold text-xl sm:text-2xl mb-2">
+        <span data-lang="en">Ready to Make an Impact?</span>
+        <span data-lang="hi" class="font-hindi">क्या आप प्रभावशाली बदलाव लाने के लिए तैयार हैं?</span>
+      </h3>
+      <p class="text-xs sm:text-sm text-royal-100 mb-5 max-w-xl mx-auto">
+        <span data-lang="en">Share your updated resume and become part of our PAN India consulting, research, media, and field operations network.</span>
+        <span data-lang="hi" class="font-hindi">अपना अद्यतन बायोडाटा (रिज्यूमे) साझा करें और हमारे पैन-इंडिया परामर्श, शोध, मीडिया एवं फील्ड नेटवर्क का हिस्सा बनें।</span>
+      </p>
+      <button
+        type="button"
+        class="open-apply-modal-btn px-6 py-3 rounded-lg bg-gold-400 hover:bg-gold-300 text-slate-950 font-bold text-xs transition shadow-md inline-flex items-center gap-2"
+        data-role-title="General Professional Roster"
+        data-role-title-hi="सामान्य पेशेवर नेटवर्क"
+        data-role-dept="Multi-Disciplinary Talent Network"
+        data-role-dept-hi="बहु-विषयक प्रतिभा नेटवर्क"
+      >
+        <span data-lang="en">Submit Your Resume</span>
+        <span data-lang="hi" class="font-hindi">अपना रिज्यूमे भेजें</span>
+        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<script is:inline>
+  // V2 Project Filters
+  const v2ProjBtns = document.querySelectorAll('.v2-proj-btn');
+  const v2ProjCards = document.querySelectorAll('.v2-proj-card');
+
+  v2ProjBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const filter = btn.getAttribute('data-filter');
+      v2ProjBtns.forEach((b) => {
+        if (b === btn) {
+          b.className = "v2-proj-btn px-3 py-1.5 rounded-lg text-xs font-bold text-white bg-royal-700 transition whitespace-nowrap";
+        } else {
+          b.className = "v2-proj-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-royal-700 transition whitespace-nowrap";
+        }
+      });
+      v2ProjCards.forEach((c) => {
+        const cat = c.getAttribute('data-category');
+        if (filter === 'all' || cat === filter) {
+          c.classList.remove('hidden');
+          c.classList.add('flex');
+        } else {
+          c.classList.add('hidden');
+          c.classList.remove('flex');
+        }
+      });
+    });
+  });
+
+  // V2 Careers Filter & Search
+  const v2DeptBtns = document.querySelectorAll('.v2-job-dept-btn');
+  const v2JobSearch = document.getElementById('v2-job-search');
+  const v2JobCards = document.querySelectorAll('.v2-job-card');
+  let v2ActiveDept = 'all';
+
+  function updateV2SearchPlaceholder() {
+    if (!v2JobSearch) return;
+    const isHi = document.body.classList.contains('lang-hi');
+    v2JobSearch.placeholder = isHi
+      ? 'पद खोजें (कंसल्टेंट, एनालिस्ट, फील्ड)...'
+      : 'Search roles (Consultant, Analyst, Field)...';
+  }
+  updateV2SearchPlaceholder();
+  window.addEventListener('krac:langchange', updateV2SearchPlaceholder);
+
+  function filterV2Jobs() {
+    const term = v2JobSearch ? v2JobSearch.value.toLowerCase().trim() : '';
+    v2JobCards.forEach((card) => {
+      const dept = card.getAttribute('data-dept');
+      const txt = card.innerText.toLowerCase();
+      const okDept = v2ActiveDept === 'all' || dept === v2ActiveDept;
+      const okSearch = !term || txt.includes(term);
+      if (okDept && okSearch) {
+        card.classList.remove('hidden');
+        card.classList.add('flex');
+      } else {
+        card.classList.add('hidden');
+        card.classList.remove('flex');
+      }
+    });
+  }
+
+  v2DeptBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      v2ActiveDept = btn.getAttribute('data-dept') || 'all';
+      v2DeptBtns.forEach((b) => {
+        if (b === btn) {
+          b.className = "v2-job-dept-btn px-3 py-1.5 rounded-lg text-xs font-bold text-white bg-royal-700 transition whitespace-nowrap";
+        } else {
+          b.className = "v2-job-dept-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-royal-700 transition whitespace-nowrap";
+        }
+      });
+      filterV2Jobs();
+    });
+  });
+
+  v2JobSearch?.addEventListener('input', filterV2Jobs);
+</script>

@@ -2,91 +2,201 @@
 import { hindiContent } from '../data/websiteData';
 ---
 
-<section class="relative pt-12 pb-16 sm:pt-20 sm:pb-24 lg:pt-28 lg:pb-32 overflow-hidden bg-gradient-to-b from-[#FBFBF9] via-[#FDFDFB] to-[#FBFBF9]">
-  
-  <!-- Subtle ambient glow background decoration -->
-  <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-96 bg-gradient-to-b from-sage-100/40 via-cream-200/20 to-transparent blur-3xl pointer-events-none -z-10"></div>
+<section class="relative pt-10 pb-14 sm:pt-16 sm:pb-20 lg:pt-20 lg:pb-24 overflow-hidden bg-gradient-to-b from-[#FBFBF9] via-[#FDFDFB] to-[#F5F5F0]/50 border-b border-cream-300/70">
 
-  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative">
+  <!-- Subtle architectural grid & ambient glow -->
+  <div class="absolute inset-0 bg-[radial-gradient(#DEDECF_1px,transparent_1px)] [background-size:24px_24px] opacity-40 pointer-events-none -z-10"></div>
+  <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-sage-100/50 rounded-full blur-3xl -translate-y-1/2 translate-x-1/4 pointer-events-none -z-10"></div>
 
-    <!-- Pill Tagline Badge -->
-    <div class="inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 rounded-full bg-sage-100 border border-sage-200 text-sage-800 text-[11px] sm:text-xs font-semibold tracking-wide mb-6 sm:mb-8 shadow-2xs">
-      <span class="w-1.5 h-1.5 rounded-full bg-sage-700 animate-pulse"></span>
-      <span data-lang="en">Where Political Intelligence Meets Strategic Execution</span>
-      <span data-lang="hi" class="font-hindi">{hindiContent.hero.badge}</span>
-    </div>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-    <!-- Editorial Headline -->
-    <h1 class="font-serif font-normal text-3xl xs:text-4xl sm:text-5xl md:text-6xl lg:text-[4.25rem] text-ink-900 tracking-tight leading-[1.12] sm:leading-[1.08] mb-6 max-w-4xl mx-auto">
-      <span data-lang="en">
-        Understanding Politics. Building Strategies. <br class="hidden sm:inline" />
-        <span class="italic font-normal text-sage-800">Delivering Impact.</span>
-      </span>
-      <span data-lang="hi" class="font-hindi leading-snug block">
-        {hindiContent.hero.titlePart1} <br class="hidden sm:inline" />
-        <span class="italic font-normal text-sage-800">{hindiContent.hero.titlePart2}</span>
-      </span>
-    </h1>
+    <!-- Split Hero Grid -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
 
-    <!-- Subtitle Description -->
-    <p class="text-sm sm:text-base md:text-lg text-ink-600 max-w-3xl mx-auto font-light leading-relaxed mb-8 sm:mb-10 text-balance">
-      <span data-lang="en">
-        <strong class="font-semibold text-ink-900">Kautilya Research & Consulting (KRAC)</strong> is a professional political consulting and research organisation delivering integrated solutions across political strategy, election management, research, data analytics, media intelligence and grassroots operations.
-      </span>
-      <span data-lang="hi" class="font-hindi">
-        {hindiContent.hero.desc}
-      </span>
-    </p>
+      <!-- Left Column: Editorial Headline & CTAs -->
+      <div class="lg:col-span-6 text-center lg:text-left">
 
-    <!-- Strategic advantage banner line -->
-    <div class="text-xs sm:text-sm font-mono uppercase tracking-wider text-sage-800 font-semibold mb-8">
-      <span data-lang="en">Our Expertise. Your Strategic Advantage.</span>
-      <span data-lang="hi" class="font-hindi">हमारी विशेषज्ञता। आपकी रणनीतिक बढ़त।</span>
-    </div>
+        <!-- Pill Tagline Badge -->
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sage-100 border border-sage-200 text-sage-800 text-[11px] sm:text-xs font-semibold tracking-wide mb-5 sm:mb-6 shadow-2xs">
+          <span class="w-1.5 h-1.5 rounded-full bg-sage-700 animate-pulse"></span>
+          <span data-lang="en">Where Political Intelligence Meets Strategic Execution</span>
+          <span data-lang="hi" class="font-hindi">{hindiContent.hero.badge}</span>
+        </div>
 
-    <!-- Responsive Action Buttons -->
-    <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 mb-14 sm:mb-18 max-w-md sm:max-w-none mx-auto">
-      <a
-        href="#services"
-        class="w-full sm:w-auto px-7 py-3.5 rounded-lg bg-deepnavy-850 hover:bg-deepnavy-900 text-white font-medium text-sm transition shadow-sm hover:shadow-md flex items-center justify-center gap-2 group"
-      >
-        <span data-lang="en">Explore Our Services</span>
-        <span data-lang="hi" class="font-hindi">{hindiContent.hero.ctaServices}</span>
-        <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-0.5 transition-transform"></i>
-      </a>
-      <a
-        href="#contact"
-        class="w-full sm:w-auto px-7 py-3.5 rounded-lg bg-white hover:bg-cream-100 border border-cream-300 text-ink-800 font-medium text-sm transition shadow-2xs hover:shadow-xs flex items-center justify-center gap-2"
-      >
-        <span data-lang="en">Connect With Us</span>
-        <span data-lang="hi" class="font-hindi">{hindiContent.hero.ctaContact}</span>
-      </a>
+        <!-- Editorial Headline -->
+        <h1 class="font-serif font-normal text-3xl xs:text-4xl sm:text-5xl xl:text-[3.65rem] text-ink-900 tracking-tight leading-[1.12] sm:leading-[1.08] mb-5">
+          <span data-lang="en">
+            Understanding Politics. <br class="hidden sm:inline" />
+            Building Strategies. <br class="hidden sm:inline" />
+            <span class="italic font-normal text-sage-800">Delivering Impact.</span>
+          </span>
+          <span data-lang="hi" class="font-hindi leading-snug block">
+            {hindiContent.hero.titlePart1} <br class="hidden sm:inline" />
+            <span class="italic font-normal text-sage-800">{hindiContent.hero.titlePart2}</span>
+          </span>
+        </h1>
+
+        <!-- Subtitle Description -->
+        <p class="text-sm sm:text-base text-ink-600 max-w-xl mx-auto lg:mx-0 font-light leading-relaxed mb-6">
+          <span data-lang="en">
+            <strong class="font-semibold text-ink-900">Kautilya Research & Consulting (KRAC)</strong> delivers integrated solutions across political strategy, election management, statistical research, big data analytics, media intelligence and grassroots field operations.
+          </span>
+          <span data-lang="hi" class="font-hindi">
+            {hindiContent.hero.desc}
+          </span>
+        </p>
+
+        <!-- Strategic Advantage Line -->
+        <div class="flex items-center justify-center lg:justify-start gap-2 text-xs font-mono uppercase tracking-wider text-sage-800 font-semibold mb-7">
+          <span class="w-5 h-px bg-sage-700 hidden sm:inline-block"></span>
+          <span data-lang="en">Our Expertise. Your Strategic Advantage.</span>
+          <span data-lang="hi" class="font-hindi">हमारी विशेषज्ञता। आपकी रणनीतिक बढ़त।</span>
+        </div>
+
+        <!-- Responsive Action Buttons -->
+        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 sm:gap-4 max-w-md sm:max-w-none mx-auto lg:mx-0">
+          <a
+            href="#services"
+            class="w-full sm:w-auto px-7 py-3.5 rounded-lg bg-deepnavy-850 hover:bg-deepnavy-900 text-white font-medium text-sm transition shadow-sm hover:shadow-md flex items-center justify-center gap-2 group"
+          >
+            <span data-lang="en">Explore Our Services</span>
+            <span data-lang="hi" class="font-hindi">{hindiContent.hero.ctaServices}</span>
+            <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-0.5 transition-transform"></i>
+          </a>
+          <a
+            href="#contact"
+            class="w-full sm:w-auto px-7 py-3.5 rounded-lg bg-white hover:bg-cream-200 border border-cream-300 text-ink-800 font-medium text-sm transition shadow-2xs hover:shadow-xs flex items-center justify-center gap-2"
+          >
+            <span data-lang="en">Connect With Us</span>
+            <span data-lang="hi" class="font-hindi">{hindiContent.hero.ctaContact}</span>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Right Column: Visual War Room Showcase + Floating Telemetry Mockup -->
+      <div class="lg:col-span-6 relative">
+        <div class="relative mx-auto max-w-xl lg:max-w-none">
+
+          <!-- Decorative Frame Backing -->
+          <div class="absolute -inset-2 sm:-inset-3 bg-gradient-to-tr from-deepnavy-850/10 via-sage-200/30 to-cream-300/40 rounded-3xl blur-sm -z-10"></div>
+
+          <!-- Main Framed Command Image -->
+          <div class="relative rounded-2xl overflow-hidden border border-cream-300 bg-deepnavy-900 shadow-xl">
+            <!-- Top Window Bar -->
+            <div class="flex items-center justify-between px-4 py-2.5 bg-deepnavy-900 border-b border-white/10 text-[11px] font-mono text-slate-300">
+              <div class="flex items-center gap-1.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-rose-400/80"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-amber-300/80"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-sage-500"></span>
+                <span class="ml-2 text-slate-400 hidden xs:inline">KRAC_COMMAND_CENTER // LIVE</span>
+              </div>
+              <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-sage-800/60 text-sage-200 border border-sage-500/30 text-[10px]">
+                <span class="w-1.5 h-1.5 rounded-full bg-sage-400 animate-pulse"></span>
+                14+ States Active
+              </span>
+            </div>
+
+            <!-- War Room Photography -->
+            <div class="relative aspect-[4/3] overflow-hidden">
+              <img
+                src="/images/hero-warroom.jpg"
+                alt="KRAC political strategists analyzing constituency analytics and India electoral map in war room"
+                class="w-full h-full object-cover object-center"
+                loading="eager"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-deepnavy-900/75 via-deepnavy-900/10 to-transparent"></div>
+
+              <!-- Bottom Overlay Caption -->
+              <div class="absolute bottom-3 left-3 right-3 sm:bottom-4 sm:left-4 sm:right-4 flex items-end justify-between gap-3">
+                <div class="bg-deepnavy-900/90 backdrop-blur-md border border-white/15 rounded-xl p-3 sm:p-3.5 text-white max-w-xs shadow-lg">
+                  <div class="flex items-center gap-2 text-[10px] font-mono text-sage-300 uppercase tracking-wider mb-1">
+                    <i data-lucide="activity" class="w-3.5 h-3.5"></i>
+                    <span>Constituency Telemetry</span>
+                  </div>
+                  <div class="text-xs sm:text-sm font-serif font-medium leading-snug">
+                    Booth-Level Sentiment & Demographic Matrix
+                  </div>
+                  <!-- Mini Sparkline SVG -->
+                  <div class="mt-2 flex items-center gap-3">
+                    <svg viewBox="0 0 100 24" class="w-24 h-5 overflow-visible" aria-hidden="true">
+                      <polyline
+                        fill="none"
+                        stroke="#86efac"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        points="0,20 15,16 30,18 45,10 60,12 75,6 90,8 100,2"
+                      />
+                      <circle cx="100" cy="2" r="2.5" fill="#86efac" />
+                    </svg>
+                    <span class="text-[11px] font-mono text-emerald-300 font-semibold">99.4% Verified</span>
+                  </div>
+                </div>
+
+                <!-- Floating Badge (Hidden on tiny screens) -->
+                <div class="hidden sm:flex flex-col items-end bg-white/95 backdrop-blur-md border border-cream-300 rounded-xl px-3.5 py-2.5 shadow-lg text-ink-900">
+                  <span class="text-[10px] font-mono uppercase text-ink-500">Field Ops</span>
+                  <span class="font-serif text-lg font-bold text-sage-800 leading-tight">CAPI & CATI</span>
+                  <span class="text-[10px] text-ink-600">GPS + Voice Audited</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
     </div>
 
     <!-- Trust Metrics Strip -->
-    <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 text-left">
-      
-      <div class="card-clean rounded-xl p-4 sm:p-6 bg-white border border-cream-300">
-        <div class="font-serif text-2xl xs:text-3xl sm:text-4xl text-ink-900 font-semibold">500+</div>
-        <div class="text-[12px] sm:text-xs text-ink-600 font-medium mt-1">Constituency Studies</div>
+    <div class="mt-12 sm:mt-16 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 text-left">
+
+      <div class="card-clean rounded-xl p-4 sm:p-5 bg-white border border-cream-300 relative overflow-hidden">
+        <div class="absolute top-0 left-0 right-0 h-1 bg-deepnavy-850"></div>
+        <div class="flex items-center justify-between mb-1">
+          <div class="font-serif text-2xl xs:text-3xl sm:text-4xl text-ink-900 font-semibold">500+</div>
+          <div class="w-8 h-8 rounded-lg bg-cream-100 text-deepnavy-850 flex items-center justify-center">
+            <i data-lucide="map" class="w-4 h-4"></i>
+          </div>
+        </div>
+        <div class="text-[12px] sm:text-xs text-ink-700 font-semibold mt-1">Constituency Studies</div>
         <div class="text-[10px] sm:text-[11px] text-sage-700 font-mono mt-0.5">Vidhan & Lok Sabha</div>
       </div>
 
-      <div class="card-clean rounded-xl p-4 sm:p-6 bg-white border border-cream-300">
-        <div class="font-serif text-2xl xs:text-3xl sm:text-4xl text-sage-700 font-semibold">10M+</div>
-        <div class="text-[12px] sm:text-xs text-ink-600 font-medium mt-1">Interviews Conducted</div>
+      <div class="card-clean rounded-xl p-4 sm:p-5 bg-white border border-cream-300 relative overflow-hidden">
+        <div class="absolute top-0 left-0 right-0 h-1 bg-sage-700"></div>
+        <div class="flex items-center justify-between mb-1">
+          <div class="font-serif text-2xl xs:text-3xl sm:text-4xl text-sage-700 font-semibold">10M+</div>
+          <div class="w-8 h-8 rounded-lg bg-sage-50 text-sage-700 flex items-center justify-center">
+            <i data-lucide="mic" class="w-4 h-4"></i>
+          </div>
+        </div>
+        <div class="text-[12px] sm:text-xs text-ink-700 font-semibold mt-1">Interviews Conducted</div>
         <div class="text-[10px] sm:text-[11px] text-sage-700 font-mono mt-0.5">CAPI & CATI Verified</div>
       </div>
 
-      <div class="card-clean rounded-xl p-4 sm:p-6 bg-white border border-cream-300">
-        <div class="font-serif text-2xl xs:text-3xl sm:text-4xl text-ink-900 font-semibold">10,000+</div>
-        <div class="text-[12px] sm:text-xs text-ink-600 font-medium mt-1">Field Investigators</div>
+      <div class="card-clean rounded-xl p-4 sm:p-5 bg-white border border-cream-300 relative overflow-hidden">
+        <div class="absolute top-0 left-0 right-0 h-1 bg-deepnavy-850"></div>
+        <div class="flex items-center justify-between mb-1">
+          <div class="font-serif text-2xl xs:text-3xl sm:text-4xl text-ink-900 font-semibold">10,000+</div>
+          <div class="w-8 h-8 rounded-lg bg-cream-100 text-deepnavy-850 flex items-center justify-center">
+            <i data-lucide="users" class="w-4 h-4"></i>
+          </div>
+        </div>
+        <div class="text-[12px] sm:text-xs text-ink-700 font-semibold mt-1">Field Investigators</div>
         <div class="text-[10px] sm:text-[11px] text-sage-700 font-mono mt-0.5">PAN India Database</div>
       </div>
 
-      <div class="card-clean rounded-xl p-4 sm:p-6 bg-white border border-cream-300">
-        <div class="font-serif text-2xl xs:text-3xl sm:text-4xl text-ink-900 font-semibold">28+</div>
-        <div class="text-[12px] sm:text-xs text-ink-600 font-medium mt-1">States & Union Terr.</div>
+      <div class="card-clean rounded-xl p-4 sm:p-5 bg-white border border-cream-300 relative overflow-hidden">
+        <div class="absolute top-0 left-0 right-0 h-1 bg-sage-700"></div>
+        <div class="flex items-center justify-between mb-1">
+          <div class="font-serif text-2xl xs:text-3xl sm:text-4xl text-ink-900 font-semibold">28+</div>
+          <div class="w-8 h-8 rounded-lg bg-sage-50 text-sage-700 flex items-center justify-center">
+            <i data-lucide="globe-2" class="w-4 h-4"></i>
+          </div>
+        </div>
+        <div class="text-[12px] sm:text-xs text-ink-700 font-semibold mt-1">States & Union Terr.</div>
         <div class="text-[10px] sm:text-[11px] text-sage-700 font-mono mt-0.5">Regional Linguistic Depth</div>
       </div>
 
@@ -94,4 +204,3 @@ import { hindiContent } from '../data/websiteData';
 
   </div>
 </section>
-

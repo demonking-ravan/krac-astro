@@ -1,0 +1,183 @@
+---
+import { whyChooseUsData, hindiContent } from '../../data/websiteData';
+
+const icons = [
+  'layers',
+  'line-chart',
+  'map-pin',
+  'shield-check',
+  'languages',
+  'users',
+  'activity',
+  'sliders'
+];
+---
+
+<!-- SECTION 2: ABOUT & CONSULTING ECOSYSTEM ON CRISP WHITE -->
+<section id="v2-about" class="py-16 sm:py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+      <!-- Left Column: Visual Ecosystem Photo + Floating Value Callout Pills -->
+      <div class="lg:col-span-6 relative">
+        <div class="relative rounded-2xl bg-royal-50 p-3 sm:p-4 border border-royal-100">
+          <div class="relative rounded-xl overflow-hidden shadow-lg aspect-[4/3]">
+            <img
+              src="/images/about-strategy.jpg"
+              alt="KRAC political consulting leadership team"
+              class="w-full h-full object-cover"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-royal-900/65 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-white">
+              <span class="px-3 py-1 rounded-full bg-gold-400 text-slate-950 text-[11px] font-bold shadow">
+                <span data-lang="en">Our Expertise. Your Strategic Advantage.</span>
+                <span data-lang="hi" class="font-hindi">हमारी विशेषज्ञता। आपकी रणनीतिक बढ़त।</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- 4 Floating Ecosystem Value Pills below image -->
+          <div class="mt-4 grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-center">
+            <div class="bg-white rounded-xl p-2.5 border border-slate-200 shadow-2xs">
+              <i data-lucide="shield-check" class="w-4 h-4 text-royal-700 mx-auto mb-1"></i>
+              <span class="text-[11px] font-bold text-slate-800 block">
+                <span data-lang="en">Integrity &amp; Ethics</span>
+                <span data-lang="hi" class="font-hindi">सत्यनिष्ठा एवं नीति</span>
+              </span>
+            </div>
+            <div class="bg-white rounded-xl p-2.5 border border-slate-200 shadow-2xs">
+              <i data-lucide="check-circle" class="w-4 h-4 text-royal-700 mx-auto mb-1"></i>
+              <span class="text-[11px] font-bold text-slate-800 block">
+                <span data-lang="en">Data Accuracy</span>
+                <span data-lang="hi" class="font-hindi">डेटा सटीकता</span>
+              </span>
+            </div>
+            <div class="bg-white rounded-xl p-2.5 border border-slate-200 shadow-2xs">
+              <i data-lucide="target" class="w-4 h-4 text-royal-700 mx-auto mb-1"></i>
+              <span class="text-[11px] font-bold text-slate-800 block">
+                <span data-lang="en">Strategic Depth</span>
+                <span data-lang="hi" class="font-hindi">रणनीतिक गहराई</span>
+              </span>
+            </div>
+            <div class="bg-white rounded-xl p-2.5 border border-slate-200 shadow-2xs">
+              <i data-lucide="zap" class="w-4 h-4 text-gold-500 mx-auto mb-1"></i>
+              <span class="text-[11px] font-bold text-slate-800 block">
+                <span data-lang="en">Fast Execution</span>
+                <span data-lang="hi" class="font-hindi">त्वरित क्रियान्वयन</span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Editorial Story + Vision/Mission Boxes -->
+      <div class="lg:col-span-6 space-y-5">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-100 text-slate-900 border border-gold-300 text-[11px] font-bold uppercase tracking-wider">
+          <span data-lang="en">About Kautilya Research &amp; Consulting</span>
+          <span data-lang="hi" class="font-hindi">{hindiContent.about.badge}</span>
+        </div>
+
+        <h2 class="font-sans font-extrabold text-3xl sm:text-4xl text-slate-900 tracking-tight leading-tight">
+          <span data-lang="en">
+            Strategy Begins with Understanding the <span class="text-royal-700">Ground Reality.</span>
+          </span>
+          <span data-lang="hi" class="font-hindi">{hindiContent.about.title}</span>
+        </h2>
+
+        <p class="text-sm text-slate-600 leading-relaxed">
+          <span data-lang="en">
+            At KRAC, we bring together political consultants, research professionals, data analysts, campaign managers and field operations teams to transform raw ground sentiment into winning campaign execution.
+          </span>
+          <span data-lang="hi" class="font-hindi">{hindiContent.about.p1} {hindiContent.about.p2}</span>
+        </p>
+
+        <!-- Vision & Mission Split Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
+          <div class="p-4 rounded-xl bg-royal-50/70 border border-royal-100">
+            <div class="flex items-center gap-2 text-royal-800 font-bold text-sm mb-1.5">
+              <i data-lucide="compass" class="w-4 h-4 text-royal-700"></i>
+              <span data-lang="en">Our Vision</span>
+              <span data-lang="hi" class="font-hindi">हमारा विजन</span>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              <span data-lang="en">
+                To emerge as a trusted and leading political consulting and research organisation in India, recognised for strategic excellence and execution.
+              </span>
+              <span data-lang="hi" class="font-hindi">{hindiContent.about.vision}</span>
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-royal-700 text-white shadow-md">
+            <div class="flex items-center gap-2 font-bold text-sm mb-1.5 text-gold-300">
+              <i data-lucide="flag" class="w-4 h-4"></i>
+              <span data-lang="en">Our Mission</span>
+              <span data-lang="hi" class="font-hindi">हमारा मिशन</span>
+            </div>
+            <p class="text-xs text-royal-100 leading-relaxed">
+              <span data-lang="en">
+                To empower political organisations, public representatives and institutions with credible research and actionable intelligence.
+              </span>
+              <span data-lang="hi" class="font-hindi">{hindiContent.about.mission}</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Philosophy Quote Bar -->
+        <div class="p-4 rounded-xl bg-slate-50 border-l-4 border-l-gold-400 border border-slate-200">
+          <p class="text-xs sm:text-sm italic text-slate-800 font-medium">
+            <span data-lang="en">
+              "Every effective strategy begins with understanding people, identifying challenges, analysing information and executing solutions."
+            </span>
+            <span data-lang="hi" class="font-hindi not-italic">"{hindiContent.about.philosophy}"</span>
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- WHY CHOOSE KRAC? 8-Card Icon Grid -->
+    <div class="mt-16 sm:mt-24 pt-14 border-t border-slate-200">
+      <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-12">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-gold-400 text-slate-950 text-[11px] font-bold uppercase tracking-wider mb-3">
+          <span data-lang="en">Why Choose KRAC?</span>
+          <span data-lang="hi" class="font-hindi">KRAC को क्यों चुनें?</span>
+        </span>
+        <h3 class="font-sans font-extrabold text-2xl sm:text-4xl text-slate-900 tracking-tight">
+          <span data-lang="en">
+            Research-Led. Strategy-Driven. <span class="text-royal-700">Execution-Focused.</span>
+          </span>
+          <span data-lang="hi" class="font-hindi">
+            शोध-आधारित। रणनीति-प्रेरित। <span class="text-royal-700">क्रियान्वयन-केंद्रित।</span>
+          </span>
+        </h3>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+        {whyChooseUsData.map((item, idx) => (
+          <div class="card-campaign rounded-2xl p-5 flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-full bg-royal-50 border border-royal-100 text-royal-700 flex items-center justify-center mb-4">
+                <i data-lucide={icons[idx] || 'check'} class="w-5 h-5"></i>
+              </div>
+              <h4 class="font-bold text-sm sm:text-base text-slate-900 mb-1.5 leading-snug">
+                <span data-lang="en">{item.title}</span>
+                <span data-lang="hi" class="font-hindi">{item.titleHi}</span>
+              </h4>
+              <p class="text-xs text-slate-600 leading-relaxed">
+                <span data-lang="en">{item.desc}</span>
+                <span data-lang="hi" class="font-hindi">{item.descHi}</span>
+              </p>
+            </div>
+            <div class="pt-3 mt-4 border-t border-slate-100 text-[10px] font-mono font-bold text-royal-700 uppercase">
+              <span data-lang="en">0{idx + 1} // KRAC Standard</span>
+              <span data-lang="hi" class="font-hindi">0{idx + 1} // KRAC मानक</span>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+
+  </div>
+</section>

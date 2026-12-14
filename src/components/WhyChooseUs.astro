@@ -13,8 +13,8 @@ const icons = [
 ];
 ---
 
-<section id="why-choose-us" class="py-16 sm:py-24 md:py-28 bg-[#F4F4EE]/50 border-t border-cream-300">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<section id="why-choose-us" class="py-16 sm:py-24 md:py-28 bg-[#F4F4EE]/50 border-t border-cream-300 relative overflow-hidden">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
 
     <!-- Header -->
     <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
@@ -40,9 +40,13 @@ const icons = [
     <!-- 8 Distinct Points Grid -->
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
       {whyChooseUsData.map((item, idx) => (
-        <div class="card-clean rounded-xl p-5 sm:p-6 bg-white flex flex-col justify-between">
-          <div>
-            <div class="w-9 h-9 rounded-lg bg-sage-50 text-sage-800 flex items-center justify-center mb-4">
+        <div class="card-clean rounded-2xl p-5 sm:p-6 bg-white flex flex-col justify-between relative overflow-hidden group">
+          <span class="absolute right-3 top-2 font-serif text-5xl font-bold text-cream-200/70 select-none pointer-events-none group-hover:text-sage-100 transition-colors">
+            0{idx + 1}
+          </span>
+
+          <div class="relative">
+            <div class="w-10 h-10 rounded-xl bg-sage-50 border border-sage-200/80 text-sage-800 flex items-center justify-center mb-4 group-hover:bg-deepnavy-850 group-hover:text-white group-hover:border-deepnavy-850 transition-colors">
               <i data-lucide={icons[idx] || 'check'} class="w-4 h-4"></i>
             </div>
             <h3 class="font-serif text-base sm:text-lg text-ink-900 mb-2 font-medium leading-snug">
@@ -52,8 +56,9 @@ const icons = [
               {item.desc}
             </p>
           </div>
-          <div class="pt-3 mt-4 border-t border-cream-200/80 text-[10px] font-mono text-sage-700 uppercase tracking-wider font-semibold">
-            Point 0{idx + 1}
+          <div class="relative pt-3 mt-4 border-t border-cream-200/80 flex items-center justify-between text-[10px] font-mono text-sage-700 uppercase tracking-wider font-semibold">
+            <span>Advantage 0{idx + 1}</span>
+            <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-sage-500"></i>
           </div>
         </div>
       ))}
@@ -61,4 +66,3 @@ const icons = [
 
   </div>
 </section>
-

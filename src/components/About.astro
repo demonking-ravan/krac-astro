@@ -12,8 +12,8 @@ const coreValues = [
 ];
 ---
 
-<section id="about" class="py-16 sm:py-24 md:py-28 bg-[#F4F4EE]/70 border-y border-cream-300">
-  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<section id="about" class="py-16 sm:py-24 md:py-28 bg-[#F4F4EE]/70 border-b border-cream-300">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 items-start">
 
@@ -67,10 +67,56 @@ const coreValues = [
             </span>
           </p>
         </div>
+
+        <!-- 7 Core Values Grid -->
+        <div class="card-clean rounded-xl p-5 sm:p-6 bg-white">
+          <div class="flex items-center justify-between mb-3.5">
+            <span class="text-xs font-mono uppercase tracking-wider text-ink-500 font-semibold">
+              <span data-lang="en">Our 7 Core Values</span>
+              <span data-lang="hi" class="font-hindi">हमारे 7 बुनियादी मूल्य</span>
+            </span>
+            <span class="text-[11px] font-mono text-sage-700 bg-sage-50 px-2 py-0.5 rounded border border-sage-200">Ethics First</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs text-ink-700 font-medium">
+            {coreValues.slice(0, 6).map((val) => (
+              <div class="flex items-center gap-2 p-2.5 rounded-lg bg-cream-100/90 border border-cream-200/60">
+                <i data-lucide={val.icon} class="w-3.5 h-3.5 text-sage-700 shrink-0"></i>
+                <span class="truncate">{val.name}</span>
+              </div>
+            ))}
+            <div class="sm:col-span-2 flex items-center gap-2 p-2.5 rounded-lg bg-sage-50 text-sage-900 border border-sage-200/80">
+              <i data-lucide={coreValues[6].icon} class="w-3.5 h-3.5 text-sage-700 shrink-0"></i>
+              <span class="font-semibold">{coreValues[6].name}</span>
+            </div>
+          </div>
+        </div>
       </div>
 
-      <!-- Right Column: Vision, Mission & Values -->
-      <div class="lg:col-span-6 space-y-4 sm:space-y-5">
+      <!-- Right Column: Editorial Strategy Image + Vision & Mission -->
+      <div class="lg:col-span-6 space-y-5">
+
+        <!-- Framed Strategy Photography -->
+        <div class="card-clean rounded-2xl overflow-hidden bg-white p-2.5 sm:p-3">
+          <div class="relative aspect-[4/3] rounded-xl overflow-hidden">
+            <img
+              src="/images/about-strategy.jpg"
+              alt="KRAC political consultants and research leaders reviewing constituency dossiers in New Delhi"
+              class="w-full h-full object-cover object-center"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-deepnavy-900/70 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-3 right-3 flex flex-wrap items-center justify-between gap-2 text-white">
+              <div class="bg-deepnavy-900/85 backdrop-blur-sm border border-white/15 rounded-lg px-3 py-1.5">
+                <span class="text-[10px] font-mono uppercase tracking-wider text-sage-300 block">Multidisciplinary Desk</span>
+                <span class="text-xs font-medium">Consultants &bull; Analysts &bull; Field Ops</span>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-sage-700/90 backdrop-blur-sm text-[11px] font-mono font-semibold border border-white/15">
+                New Delhi &bull; State Hubs
+              </span>
+            </div>
+          </div>
+        </div>
 
         <!-- Vision & Mission Card -->
         <div class="card-clean rounded-xl p-5 sm:p-6 bg-white space-y-4">
@@ -115,35 +161,9 @@ const coreValues = [
           </div>
         </div>
 
-        <!-- 7 Core Values Grid -->
-        <div class="card-clean rounded-xl p-5 sm:p-6 bg-white">
-          <div class="flex items-center justify-between mb-3.5">
-            <span class="text-xs font-mono uppercase tracking-wider text-ink-500 font-semibold">
-              <span data-lang="en">Our 7 Core Values</span>
-              <span data-lang="hi" class="font-hindi">हमारे 7 बुनियादी मूल्य</span>
-            </span>
-            <span class="text-[11px] font-mono text-sage-700 bg-sage-50 px-2 py-0.5 rounded border border-sage-200">Ethics First</span>
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs text-ink-700 font-medium">
-            {coreValues.slice(0, 6).map((val) => (
-              <div class="flex items-center gap-2 p-2.5 rounded-lg bg-cream-100/90 border border-cream-200/60">
-                <i data-lucide="check" class="w-3.5 h-3.5 text-sage-700 shrink-0"></i>
-                <span class="truncate">{val.name}</span>
-              </div>
-            ))}
-            <!-- 7th Value spans across on sm+ -->
-            <div class="sm:col-span-2 flex items-center gap-2 p-2.5 rounded-lg bg-sage-50 text-sage-900 border border-sage-200/80">
-              <i data-lucide="check" class="w-3.5 h-3.5 text-sage-700 shrink-0"></i>
-              <span class="font-semibold">{coreValues[6].name}</span>
-            </div>
-          </div>
-        </div>
-
       </div>
 
     </div>
 
   </div>
 </section>
-

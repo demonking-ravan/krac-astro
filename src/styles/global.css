@@ -31,6 +31,21 @@
   --color-deepnavy-800: #162737;
   --color-deepnavy-850: #0F1E2C;
   --color-deepnavy-900: #0B151F;
+
+  /* V2 Campaign Cobalt Blue & Gold Palette */
+  --color-royal-50: #EEF5FF;
+  --color-royal-100: #DCEAFF;
+  --color-royal-200: #BFD8FF;
+  --color-royal-500: #1D6FE2;
+  --color-royal-600: #0E5AC7;
+  --color-royal-700: #0A4DA2;
+  --color-royal-800: #083C80;
+  --color-royal-900: #062A5C;
+
+  --color-gold-100: #FEF3C7;
+  --color-gold-300: #FCD34D;
+  --color-gold-400: #FBBF24;
+  --color-gold-500: #F59E0B;
 }
 
 /* Custom Base Resets and Utilities */
@@ -83,4 +98,18 @@ body.lang-hi [data-lang="en"] {
 }
 body:not(.lang-hi) [data-lang="hi"] {
   display: none !important;
+}
+
+/* V2 Campaign Card Style */
+.card-campaign {
+  background-color: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 4px 18px rgba(10, 77, 162, 0.06);
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.22s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s ease;
+}
+
+.card-campaign:hover {
+  transform: translateY(-2px);
+  border-color: #BFD8FF;
+  box-shadow: 0 12px 28px rgba(10, 77, 162, 0.11);
 }

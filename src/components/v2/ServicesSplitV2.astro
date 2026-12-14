@@ -1,0 +1,353 @@
+---
+import { servicesData, hindiContent } from '../../data/websiteData';
+---
+
+<!-- SECTION 5: ALTERNATING VISUAL SERVICE SPOTLIGHTS + DUAL PHONE APP MOCKUPS -->
+<section id="v2-services" class="bg-white">
+
+  <!-- Header Band -->
+  <div class="py-14 sm:py-18 border-b border-slate-200 bg-slate-50/70">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <span class="inline-block px-3.5 py-1 rounded-full bg-gold-400 text-slate-950 text-[11px] font-bold uppercase tracking-wider mb-3">
+        <span data-lang="en">Comprehensive Consulting &amp; Research Solutions</span>
+        <span data-lang="hi" class="font-hindi">{hindiContent.capabilities.badge}</span>
+      </span>
+      <h2 class="font-sans font-extrabold text-3xl sm:text-4xl md:text-5xl text-slate-900 tracking-tight">
+        <span data-lang="en">Our 7 Core <span class="text-royal-700">Campaign Capabilities</span></span>
+        <span data-lang="hi" class="font-hindi">{hindiContent.capabilities.title}</span>
+      </h2>
+      <p class="text-xs sm:text-sm text-slate-600 mt-3 max-w-2xl mx-auto">
+        <span data-lang="en">Every engagement integrates empirical intelligence, data infrastructure, communication strategy, and grassroots manpower.</span>
+        <span data-lang="hi" class="font-hindi">प्रत्येक परियोजना में अनुभवजन्य शोध, डेटा प्रबंधन, संचार रणनीति और जमीनी जनशक्ति का समावेश।</span>
+      </p>
+    </div>
+  </div>
+
+  <!-- BLOCK A (WHITE): Consulting & Opinion Research (Pillars 01 & 02) -->
+  <div class="py-16 sm:py-20 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <div class="lg:col-span-6 space-y-4">
+          <span class="px-3 py-1 rounded-full bg-royal-50 text-royal-700 border border-royal-200 text-xs font-mono font-bold">
+            <span data-lang="en">PILLARS 01 &amp; 02</span>
+            <span data-lang="hi" class="font-hindi">स्तंभ 01 एवं 02</span>
+          </span>
+          <h3 class="font-sans font-extrabold text-2xl sm:text-3xl text-slate-900">
+            <span data-lang="en">Political Consulting, Strategy &amp; <span class="text-royal-700">Opinion Polling</span></span>
+            <span data-lang="hi" class="font-hindi">राजनीतिक परामर्श, रणनीति एवं <span class="text-royal-700">जनमत सर्वेक्षण</span></span>
+          </h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            <span data-lang="en">
+              Customised election frameworks, assembly &amp; parliamentary assessments, candidate perception audits, and structured pre/post-election studies grounded in rigorous sample methodology.
+            </span>
+            <span data-lang="hi" class="font-hindi">
+              अनुकूलित चुनावी रणनीतियाँ, विधानसभा एवं लोकसभा क्षेत्र आकलन, प्रत्याशी लोकप्रियता ऑडिट तथा वैज्ञानिक सैंपलिंग पर आधारित चुनाव-पूर्व व चुनाव-पश्चात अध्ययन।
+            </span>
+          </p>
+          <div class="flex flex-wrap gap-2.5 pt-1">
+            <button type="button" data-cap-id="01" class="open-cap-modal-btn px-4 py-2 rounded-lg bg-royal-700 hover:bg-royal-800 text-white text-xs font-bold transition shadow-2xs">
+              <span data-lang="en">Scope 01: Election Strategy &rarr;</span>
+              <span data-lang="hi" class="font-hindi">विवरण 01: चुनावी रणनीति &rarr;</span>
+            </button>
+            <button type="button" data-cap-id="02" class="open-cap-modal-btn px-4 py-2 rounded-lg bg-white hover:bg-royal-50 border border-royal-200 text-royal-800 text-xs font-bold transition">
+              <span data-lang="en">Scope 02: Opinion Polls &rarr;</span>
+              <span data-lang="hi" class="font-hindi">विवरण 02: जनमत सर्वेक्षण &rarr;</span>
+            </button>
+          </div>
+        </div>
+        <div class="lg:col-span-6">
+          <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-lg aspect-[16/10]">
+            <img src="/images/v2-rally-grassroots.jpg" alt="Constituency perception and public outreach" class="w-full h-full object-cover" loading="lazy" />
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Sub-cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="p-5 rounded-2xl bg-royal-50/70 border border-royal-100">
+          <i data-lucide="compass" class="w-5 h-5 text-royal-700 mb-2"></i>
+          <h4 class="font-bold text-sm text-slate-900 mb-1">
+            <span data-lang="en">Constituency Landscape</span>
+            <span data-lang="hi" class="font-hindi">निर्वाचन क्षेत्र परिदृश्य</span>
+          </h4>
+          <p class="text-xs text-slate-600">
+            <span data-lang="en">Assembly &amp; Lok Sabha political mapping, incumbency diagnostics, and organisational audits.</span>
+            <span data-lang="hi" class="font-hindi">विधानसभा व लोकसभा राजनीतिक मानचित्रण, सत्ता-विरोधी विश्लेषण और संगठन ऑडिट।</span>
+          </p>
+        </div>
+        <div class="p-5 rounded-2xl bg-royal-50/70 border border-royal-100">
+          <i data-lucide="clipboard-check" class="w-5 h-5 text-royal-700 mb-2"></i>
+          <h4 class="font-bold text-sm text-slate-900 mb-1">
+            <span data-lang="en">Voter Feedback Studies</span>
+            <span data-lang="hi" class="font-hindi">मतदाता प्रतिक्रिया अध्ययन</span>
+          </h4>
+          <p class="text-xs text-slate-600">
+            <span data-lang="en">Public opinion polls, candidate favorability tracking, and governance issue assessments.</span>
+            <span data-lang="hi" class="font-hindi">जनमत सर्वेक्षण, प्रत्याशी स्वीकार्यता ट्रैकिंग और स्थानीय शासन मुद्दों का आकलन।</span>
+          </p>
+        </div>
+        <div class="p-5 rounded-2xl bg-royal-50/70 border border-royal-100">
+          <i data-lucide="scale" class="w-5 h-5 text-royal-700 mb-2"></i>
+          <h4 class="font-bold text-sm text-slate-900 mb-1">
+            <span data-lang="en">Pre, Post &amp; Exit Studies</span>
+            <span data-lang="hi" class="font-hindi">चुनाव-पूर्व, पश्चात व एग्जिट अध्ययन</span>
+          </h4>
+          <p class="text-xs text-slate-600">
+            <span data-lang="en">Longitudinal wave tracking and exit poll research conducted per applicable legal norms.</span>
+            <span data-lang="hi" class="font-hindi">निरंतर वेब ट्रैकिंग और लागू कानूनी प्रावधानों के अनुरूप एग्जिट पोल अनुसंधान।</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BLOCK B (ROYAL BLUE): Data Analytics & War Room Command (Pillars 03 & 06) -->
+  <div class="py-16 sm:py-20 bg-gradient-to-r from-royal-800 to-royal-700 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <div class="lg:col-span-6 order-2 lg:order-1">
+          <div class="rounded-2xl overflow-hidden border-2 border-white/20 shadow-2xl aspect-[16/10]">
+            <img src="/images/data-analytics.jpg" alt="India political intelligence dashboard workstation" class="w-full h-full object-cover" loading="lazy" />
+          </div>
+        </div>
+        <div class="lg:col-span-6 order-1 lg:order-2 space-y-4">
+          <span class="px-3 py-1 rounded-full bg-gold-400 text-slate-950 text-xs font-mono font-bold">
+            <span data-lang="en">PILLARS 03 &amp; 06</span>
+            <span data-lang="hi" class="font-hindi">स्तंभ 03 एवं 06</span>
+          </span>
+          <h3 class="font-sans font-extrabold text-2xl sm:text-3xl text-white">
+            <span data-lang="en">Data Analytics, Booth Intelligence &amp; <span class="text-gold-300">War Room Command</span></span>
+            <span data-lang="hi" class="font-hindi">डेटा एनालिटिक्स, बूथ विश्लेषण एवं <span class="text-gold-300">वॉर रूम प्रबंधन</span></span>
+          </h3>
+          <p class="text-sm text-royal-100 leading-relaxed">
+            <span data-lang="en">
+              Transform raw survey streams and historical booth datasets into interactive intelligence dashboards, backed by 24/7 war rooms monitoring daily campaign execution and issue escalation.
+            </span>
+            <span data-lang="hi" class="font-hindi">
+              कच्चे सर्वे डेटा और ऐतिहासिक बूथ आंकड़ों को लाइव इंटेलिजेंस डैशबोर्ड में बदलना, साथ ही 24/7 वॉर रूम द्वारा दैनिक अभियान की निगरानी।
+            </span>
+          </p>
+          <div class="flex flex-wrap gap-2.5 pt-1">
+            <button type="button" data-cap-id="03" class="open-cap-modal-btn px-4 py-2 rounded-lg bg-gold-400 hover:bg-gold-300 text-slate-950 text-xs font-bold transition shadow-sm">
+              <span data-lang="en">Scope 03: Data Analytics &rarr;</span>
+              <span data-lang="hi" class="font-hindi">विवरण 03: डेटा एनालिटिक्स &rarr;</span>
+            </button>
+            <button type="button" data-cap-id="06" class="open-cap-modal-btn px-4 py-2 rounded-lg bg-white/15 hover:bg-white/25 border border-white/25 text-white text-xs font-bold transition">
+              <span data-lang="en">Scope 06: War Room &rarr;</span>
+              <span data-lang="hi" class="font-hindi">विवरण 06: वॉर रूम &rarr;</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Crisp White Cards inside Blue Band -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-slate-900">
+        <div class="p-5 rounded-2xl bg-white shadow-lg">
+          <i data-lucide="database" class="w-5 h-5 text-royal-700 mb-2"></i>
+          <h4 class="font-bold text-sm mb-1">
+            <span data-lang="en">Booth-Level Databases</span>
+            <span data-lang="hi" class="font-hindi">बूथ-स्तरीय डेटाबेस</span>
+          </h4>
+          <p class="text-xs text-slate-600">
+            <span data-lang="en">Multi-tier data cleaning, historical swing indexing, and constituency telemetry dashboards.</span>
+            <span data-lang="hi" class="font-hindi">बहु-स्तरीय डेटा क्लीनिंग, ऐतिहासिक वोट स्विंग विश्लेषण और निर्वाचन क्षेत्र डैशबोर्ड।</span>
+          </p>
+        </div>
+        <div class="p-5 rounded-2xl bg-white shadow-lg">
+          <i data-lucide="shield" class="w-5 h-5 text-royal-700 mb-2"></i>
+          <h4 class="font-bold text-sm mb-1">
+            <span data-lang="en">Centralized War Rooms</span>
+            <span data-lang="hi" class="font-hindi">केंद्रीकृत वॉर रूम</span>
+          </h4>
+          <p class="text-xs text-slate-600">
+            <span data-lang="en">Physical &amp; digital command centers tracking daily field cadence and leadership briefings.</span>
+            <span data-lang="hi" class="font-hindi">दैनिक फील्ड गतिविधियों और नेतृत्व ब्रीफिंग की निगरानी करने वाले भौतिक व डिजिटल कमांड सेंटर।</span>
+          </p>
+        </div>
+        <div class="p-5 rounded-2xl bg-white shadow-lg">
+          <i data-lucide="alert-circle" class="w-5 h-5 text-gold-500 mb-2"></i>
+          <h4 class="font-bold text-sm mb-1">
+            <span data-lang="en">Issue Escalation &amp; Audits</span>
+            <span data-lang="hi" class="font-hindi">त्वरित समाधान एवं ऑडिट</span>
+          </h4>
+          <p class="text-xs text-slate-600">
+            <span data-lang="en">Real-time field reporting systems with rapid anomaly detection and strategic review cycles.</span>
+            <span data-lang="hi" class="font-hindi">रीयल-टाइम फील्ड रिपोर्टिंग सिस्टम और त्वरित रणनीतिक समीक्षा प्रणाली।</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BLOCK C (WHITE): Ground Operations, Media & Dual Smartphone Mockups (Pillars 04, 05 & 07) -->
+  <div class="py-16 sm:py-24 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
+
+      <!-- Dual Smartphone Showcase -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-5 space-y-4">
+          <span class="px-3 py-1 rounded-full bg-gold-400 text-slate-950 text-xs font-mono font-bold">
+            <span data-lang="en">PILLARS 04, 05 &amp; 07</span>
+            <span data-lang="hi" class="font-hindi">स्तंभ 04, 05 एवं 07</span>
+          </span>
+          <h3 class="font-sans font-extrabold text-2xl sm:text-4xl text-slate-900 leading-tight">
+            <span data-lang="en">Ground Operations, Media &amp; <span class="text-royal-700">PAN India Manpower</span></span>
+            <span data-lang="hi" class="font-hindi">जमीनी संचालन, मीडिया एवं <span class="text-royal-700">पैन-इंडिया मैनपावर</span></span>
+          </h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            <span data-lang="en">
+              Seamless field-to-war-room synchronization: deploy CAPI/CATI survey teams across India while our creative studio shapes digital perception across 12+ languages.
+            </span>
+            <span data-lang="hi" class="font-hindi">
+              फील्ड से वॉर रूम तक सहज तालमेल: पूरे भारत में CAPI/CATI सर्वे टीमों की तैनाती और 12+ भाषाओं में प्रभावी डिजिटल अभियान संचालन।
+            </span>
+          </p>
+          <div class="flex flex-wrap gap-2 pt-2">
+            <button type="button" data-cap-id="04" class="open-cap-modal-btn px-3.5 py-2 rounded-lg bg-royal-700 text-white text-xs font-bold hover:bg-royal-800 transition">
+              <span data-lang="en">04. Ground Ops</span>
+              <span data-lang="hi" class="font-hindi">04. जमीनी संचालन</span>
+            </button>
+            <button type="button" data-cap-id="05" class="open-cap-modal-btn px-3.5 py-2 rounded-lg bg-royal-50 text-royal-800 border border-royal-200 text-xs font-bold hover:bg-royal-100 transition">
+              <span data-lang="en">05. Digital Media</span>
+              <span data-lang="hi" class="font-hindi">05. डिजिटल मीडिया</span>
+            </button>
+            <button type="button" data-cap-id="07" class="open-cap-modal-btn px-3.5 py-2 rounded-lg bg-gold-400 text-slate-950 text-xs font-bold hover:bg-gold-300 transition">
+              <span data-lang="en">07. PAN India Manpower</span>
+              <span data-lang="hi" class="font-hindi">07. पैन-इंडिया मैनपावर</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Dual Side-by-Side Smartphone Mockups -->
+        <div class="lg:col-span-7 flex flex-col sm:flex-row items-center justify-center gap-6">
+          <!-- White CAPI Phone -->
+          <div class="w-64 rounded-[30px] border-[6px] border-slate-900 bg-white shadow-2xl overflow-hidden">
+            <div class="bg-slate-900 text-white px-4 py-2 flex items-center justify-between text-[10px] font-mono">
+              <span>KRAC CAPI v4</span>
+              <span class="text-emerald-400">● GPS LOCKED</span>
+            </div>
+            <div class="p-4 space-y-3 bg-slate-50">
+              <div class="p-3 rounded-xl bg-royal-50 border border-royal-100">
+                <span class="text-[10px] font-mono text-royal-700 font-bold uppercase block">
+                  <span data-lang="en">Booth #142 • Survey</span>
+                  <span data-lang="hi" class="font-hindi">बूथ #142 • सर्वे</span>
+                </span>
+                <span class="text-xs font-extrabold text-slate-900">
+                  <span data-lang="en">Voter Sentiment Capture</span>
+                  <span data-lang="hi" class="font-hindi">मतदाता भावना संग्रह</span>
+                </span>
+              </div>
+              <div class="space-y-2 text-[11px]">
+                <div class="flex justify-between p-2 rounded-lg bg-white border border-slate-200">
+                  <span class="text-slate-600">
+                    <span data-lang="en">Audio Back-Check</span>
+                    <span data-lang="hi" class="font-hindi">ऑडियो ऑडिट</span>
+                  </span>
+                  <span class="font-bold text-emerald-700">ACTIVE</span>
+                </div>
+                <div class="flex justify-between p-2 rounded-lg bg-white border border-slate-200">
+                  <span class="text-slate-600">
+                    <span data-lang="en">Regional Dialect</span>
+                    <span data-lang="hi" class="font-hindi">क्षेत्रीय भाषा</span>
+                  </span>
+                  <span class="font-bold text-slate-900">हिन्दी / Local</span>
+                </div>
+                <div class="flex justify-between p-2 rounded-lg bg-white border border-slate-200">
+                  <span class="text-slate-600">
+                    <span data-lang="en">Sample Target</span>
+                    <span data-lang="hi" class="font-hindi">सैंपल लक्ष्य</span>
+                  </span>
+                  <span class="font-bold text-royal-700">94%</span>
+                </div>
+              </div>
+              <div class="py-2 rounded-lg bg-royal-700 text-white text-center text-[11px] font-bold">
+                <span data-lang="en">Upload Verified Record</span>
+                <span data-lang="hi" class="font-hindi">सत्यापित डेटा अपलोड करें</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Royal Blue War Room Phone -->
+          <div class="w-64 rounded-[30px] border-[6px] border-slate-900 bg-royal-800 text-white shadow-2xl overflow-hidden">
+            <div class="bg-royal-950 text-white px-4 py-2 flex items-center justify-between text-[10px] font-mono">
+              <span>WAR ROOM LIVE</span>
+              <span class="text-gold-300">28+ STATES</span>
+            </div>
+            <div class="p-4 space-y-3">
+              <div class="p-3 rounded-xl bg-white/10 border border-white/15">
+                <span class="text-[10px] font-mono text-gold-300 font-bold uppercase block">
+                  <span data-lang="en">Executive Digest</span>
+                  <span data-lang="hi" class="font-hindi">नेतृत्व सारांश</span>
+                </span>
+                <span class="text-xs font-extrabold">
+                  <span data-lang="en">Constituency Turnout &amp; Media</span>
+                  <span data-lang="hi" class="font-hindi">क्षेत्र मतदान एवं मीडिया रिपोर्ट</span>
+                </span>
+              </div>
+              <div class="space-y-2 text-[11px]">
+                <div class="p-2 rounded-lg bg-white/10 flex justify-between">
+                  <span class="text-royal-100">
+                    <span data-lang="en">Digital Reach</span>
+                    <span data-lang="hi" class="font-hindi">डिजिटल पहुंच</span>
+                  </span>
+                  <span class="font-bold text-gold-300">35M+</span>
+                </div>
+                <div class="p-2 rounded-lg bg-white/10 flex justify-between">
+                  <span class="text-royal-100">
+                    <span data-lang="en">Field Teams Active</span>
+                    <span data-lang="hi" class="font-hindi">सक्रिय फील्ड टीम</span>
+                  </span>
+                  <span class="font-bold text-white">500+</span>
+                </div>
+                <div class="p-2 rounded-lg bg-white/10 flex justify-between">
+                  <span class="text-royal-100">
+                    <span data-lang="en">Volunteer Cadence</span>
+                    <span data-lang="hi" class="font-hindi">स्वयंसेवक समन्वय</span>
+                  </span>
+                  <span class="font-bold text-emerald-300">On Track</span>
+                </div>
+              </div>
+              <div class="py-2 rounded-lg bg-gold-400 text-slate-950 text-center text-[11px] font-extrabold">
+                <span data-lang="en">View Constituency Matrix</span>
+                <span data-lang="hi" class="font-hindi">निर्वाचन क्षेत्र मैट्रिक्स देखें</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Full 7-Capability Quick Directory Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-6 border-t border-slate-200">
+        {servicesData.map((srv) => (
+          <div class="card-campaign rounded-2xl p-5 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="px-2 py-0.5 rounded bg-royal-700 text-white font-mono text-[11px] font-bold">{srv.num}</span>
+                <i data-lucide={srv.icon} class="w-4 h-4 text-royal-600"></i>
+              </div>
+              <h4 class="font-bold text-sm text-slate-900 mb-1.5">
+                <span data-lang="en">{srv.title}</span>
+                <span data-lang="hi" class="font-hindi">{srv.titleHi}</span>
+              </h4>
+              <p class="text-xs text-slate-600 leading-relaxed mb-3">
+                <span data-lang="en">{srv.summary}</span>
+                <span data-lang="hi" class="font-hindi">{srv.summaryHi}</span>
+              </p>
+            </div>
+            <button
+              type="button"
+              data-cap-id={srv.id}
+              class="open-cap-modal-btn text-left text-xs font-bold text-royal-700 hover:text-royal-900 flex items-center justify-between pt-2 border-t border-slate-100"
+            >
+              <span data-lang="en">View Scope</span>
+              <span data-lang="hi" class="font-hindi">विस्तृत विवरण देखें</span>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        ))}
+      </div>
+
+    </div>
+  </div>
+
+</section>

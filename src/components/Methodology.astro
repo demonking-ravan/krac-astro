@@ -2,17 +2,20 @@
 import { methodologyData, hindiContent } from '../data/websiteData';
 
 const stepSequence = [
-  { en: 'Understand', hi: 'समझना' },
-  { en: 'Research', hi: 'शोध करना' },
-  { en: 'Analyse', hi: 'विश्लेषण करना' },
-  { en: 'Strategise', hi: 'रणनीति बनाना' },
-  { en: 'Execute', hi: 'क्रियान्वयन करना' },
-  { en: 'Evaluate', hi: 'मूल्यांकन करना' }
+  { en: 'Understand', hi: 'समझना', icon: 'eye' },
+  { en: 'Research', hi: 'शोध करना', icon: 'search' },
+  { en: 'Analyse', hi: 'विश्लेषण करना', icon: 'bar-chart-2' },
+  { en: 'Strategise', hi: 'रणनीति बनाना', icon: 'compass' },
+  { en: 'Execute', hi: 'क्रियान्वयन करना', icon: 'zap' },
+  { en: 'Evaluate', hi: 'मूल्यांकन करना', icon: 'check-circle-2' }
 ];
 ---
 
-<section id="methodology" class="py-16 sm:py-24 md:py-28 bg-[#FBFBF9] border-b border-cream-300">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<section id="methodology" class="py-16 sm:py-24 md:py-28 bg-[#FBFBF9] border-b border-cream-300 relative overflow-hidden">
+  <!-- Subtle background pattern -->
+  <div class="absolute inset-0 bg-[radial-gradient(#EBEBE5_1px,transparent_1px)] [background-size:20px_20px] opacity-60 pointer-events-none"></div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
 
     <!-- Header -->
     <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-14">
@@ -32,46 +35,56 @@ const stepSequence = [
         From Intelligence to Impact — We believe that successful consulting requires a seamless integration of research, strategic planning and disciplined execution.
       </p>
 
-      <!-- Responsive Flow Diagram (Solves mobile wrapping bug!) -->
-      <div class="mt-6 sm:mt-8 p-3 sm:p-4 rounded-xl bg-cream-100 border border-cream-300 inline-flex flex-wrap items-center justify-center gap-2 max-w-full text-xs font-mono font-medium text-ink-700">
+      <!-- Responsive Connected Flow Pipeline -->
+      <div class="mt-7 p-3.5 sm:p-4 rounded-2xl bg-deepnavy-850 text-white border border-deepnavy-700 inline-flex flex-wrap items-center justify-center gap-2 max-w-full text-xs font-mono shadow-md">
         {stepSequence.map((item, idx) => (
           <div class="inline-flex items-center gap-2">
-            <span class="px-2.5 py-1 rounded bg-white border border-cream-300 text-ink-800 font-semibold shadow-2xs">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-deepnavy-800 border border-white/10 text-white font-medium">
+              <i data-lucide={item.icon} class="w-3.5 h-3.5 text-sage-500"></i>
               <span data-lang="en">{item.en}</span>
               <span data-lang="hi" class="font-hindi">{item.hi}</span>
             </span>
             {idx < stepSequence.length - 1 && (
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-sage-600 shrink-0"></i>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5 text-sage-500 shrink-0"></i>
             )}
           </div>
         ))}
       </div>
     </div>
 
-    <!-- 6-Step Clean Cards Grid -->
+    <!-- 6-Step Visual Cards Grid -->
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
-      {methodologyData.map((step) => (
-        <div class="card-clean rounded-xl p-5 sm:p-6 bg-white flex flex-col justify-between">
-          <div>
-            <div class="flex items-center justify-between mb-3">
-              <span class="text-xs font-mono font-bold text-sage-700 bg-sage-50 px-2 py-0.5 rounded border border-sage-200">
-                {step.step} / {step.code}
-              </span>
-              <span class="text-[11px] font-mono text-ink-400">Phase {step.step}</span>
+      {methodologyData.map((step, idx) => (
+        <div class="card-clean rounded-2xl p-5 sm:p-6 bg-white flex flex-col justify-between relative overflow-hidden group">
+          <!-- Large subtle background phase numeral -->
+          <span class="absolute -right-2 -top-4 font-serif text-7xl font-bold text-cream-200/80 select-none pointer-events-none group-hover:text-sage-100/80 transition-colors">
+            {step.step}
+          </span>
+
+          <div class="relative">
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex items-center gap-2">
+                <div class="w-9 h-9 rounded-xl bg-deepnavy-850 text-white flex items-center justify-center shadow-2xs group-hover:bg-sage-700 transition-colors">
+                  <i data-lucide={stepSequence[idx]?.icon || 'circle'} class="w-4 h-4"></i>
+                </div>
+                <span class="text-xs font-mono font-bold text-sage-700 bg-sage-50 px-2.5 py-0.5 rounded border border-sage-200">
+                  {step.step} / {step.code}
+                </span>
+              </div>
             </div>
-            
+
             <h3 class="font-serif text-lg sm:text-xl text-ink-900 mb-2 font-medium">
               {step.title}
             </h3>
 
-            <p class="text-xs text-ink-600 leading-relaxed font-light mb-4">
+            <p class="text-xs text-ink-600 leading-relaxed font-light mb-5">
               {step.description}
             </p>
           </div>
 
-          <div class="pt-3 border-t border-cream-200/80 flex items-center justify-between text-xs font-mono">
+          <div class="relative pt-3 border-t border-cream-200/80 flex items-center justify-between text-xs font-mono">
             <span class="text-ink-400 text-[11px]">Primary Focus:</span>
-            <span class="text-sage-800 font-medium text-[11px] text-right truncate ml-2">{step.keyAction}</span>
+            <span class="text-sage-800 font-semibold text-[11px] text-right truncate ml-2">{step.keyAction}</span>
           </div>
         </div>
       ))}
@@ -79,4 +92,3 @@ const stepSequence = [
 
   </div>
 </section>
-

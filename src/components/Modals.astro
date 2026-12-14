@@ -39,7 +39,8 @@ import { servicesData } from '../data/websiteData';
 
     <div class="border-t border-cream-200 pt-4">
       <h4 class="text-xs font-mono font-semibold text-ink-900 uppercase tracking-wider mb-3">
-        Comprehensive Scope & Deliverables:
+        <span data-lang="en">Comprehensive Scope &amp; Deliverables:</span>
+        <span data-lang="hi" class="font-hindi">विस्तृत कार्यक्षेत्र एवं सेवाएँ:</span>
       </h4>
       <ul id="cap-modal-list" class="space-y-2 text-xs sm:text-sm text-ink-700 font-light">
         <!-- Injected via JavaScript -->
@@ -47,13 +48,17 @@ import { servicesData } from '../data/websiteData';
     </div>
 
     <div class="mt-6 pt-4 border-t border-cream-200 flex flex-col sm:flex-row items-center justify-between gap-3">
-      <span class="text-[11px] text-ink-400 font-mono">Confidential Briefing Scope</span>
+      <span class="text-[11px] text-ink-400 font-mono">
+        <span data-lang="en">Confidential Briefing Scope</span>
+        <span data-lang="hi" class="font-hindi">गोपनीय परामर्श कार्यक्षेत्र</span>
+      </span>
       <a
         id="cap-modal-cta"
         href="#contact"
         class="w-full sm:w-auto px-5 py-2.5 rounded-lg bg-deepnavy-850 text-white text-xs font-medium hover:bg-deepnavy-900 transition text-center shadow-2xs"
       >
-        Commission Consulting Desk &rarr;
+        <span data-lang="en">Commission Consulting Desk &rarr;</span>
+        <span data-lang="hi" class="font-hindi">परामर्श डेस्क से जुड़ें &rarr;</span>
       </a>
     </div>
 
@@ -89,13 +94,19 @@ import { servicesData } from '../data/websiteData';
       <h3 id="modal-role-name" class="font-serif text-xl sm:text-2xl text-ink-900 mt-1 font-medium">
         Political Consultant
       </h3>
-      <p class="text-xs text-ink-500 font-light mt-0.5">Submit your credentials to KRAC Talent Acquisition.</p>
+      <p class="text-xs text-ink-500 font-light mt-0.5">
+        <span data-lang="en">Submit your credentials to KRAC Talent Acquisition.</span>
+        <span data-lang="hi" class="font-hindi">KRAC टैलेंट एक्विजिशन को अपना विवरण भेजें।</span>
+      </p>
     </div>
 
     <form id="apply-form" class="space-y-3.5">
 
       <div>
-        <label for="app-name" class="block text-xs font-medium text-ink-700 mb-1">Full Legal Name *</label>
+        <label for="app-name" class="block text-xs font-medium text-ink-700 mb-1">
+          <span data-lang="en">Full Legal Name *</span>
+          <span data-lang="hi" class="font-hindi">पूरा नाम *</span>
+        </label>
         <input
           id="app-name"
           type="text"
@@ -107,7 +118,10 @@ import { servicesData } from '../data/websiteData';
 
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
         <div>
-          <label for="app-email" class="block text-xs font-medium text-ink-700 mb-1">Email Address *</label>
+          <label for="app-email" class="block text-xs font-medium text-ink-700 mb-1">
+            <span data-lang="en">Email Address *</span>
+            <span data-lang="hi" class="font-hindi">ईमेल पता *</span>
+          </label>
           <input
             id="app-email"
             type="email"
@@ -117,7 +131,10 @@ import { servicesData } from '../data/websiteData';
           />
         </div>
         <div>
-          <label for="app-phone" class="block text-xs font-medium text-ink-700 mb-1">Mobile / WhatsApp *</label>
+          <label for="app-phone" class="block text-xs font-medium text-ink-700 mb-1">
+            <span data-lang="en">Mobile / WhatsApp *</span>
+            <span data-lang="hi" class="font-hindi">मोबाइल / व्हाट्सएप *</span>
+          </label>
           <input
             id="app-phone"
             type="tel"
@@ -130,7 +147,10 @@ import { servicesData } from '../data/websiteData';
 
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
         <div>
-          <label for="app-exp" class="block text-xs font-medium text-ink-700 mb-1">Total Experience</label>
+          <label for="app-exp" class="block text-xs font-medium text-ink-700 mb-1">
+            <span data-lang="en">Total Experience</span>
+            <span data-lang="hi" class="font-hindi">कुल अनुभव</span>
+          </label>
           <select
             id="app-exp"
             class="w-full px-3.5 py-2.5 rounded-lg bg-cream-50 border border-cream-300 text-xs text-ink-900 focus:outline-none focus:border-sage-500 transition"
@@ -142,7 +162,10 @@ import { servicesData } from '../data/websiteData';
           </select>
         </div>
         <div>
-          <label for="app-loc" class="block text-xs font-medium text-ink-700 mb-1">Current Location *</label>
+          <label for="app-loc" class="block text-xs font-medium text-ink-700 mb-1">
+            <span data-lang="en">Current Location *</span>
+            <span data-lang="hi" class="font-hindi">वर्तमान स्थान *</span>
+          </label>
           <input
             id="app-loc"
             type="text"
@@ -154,7 +177,10 @@ import { servicesData } from '../data/websiteData';
       </div>
 
       <div>
-        <label for="app-linkedin" class="block text-xs font-medium text-ink-700 mb-1">LinkedIn Profile / Portfolio URL</label>
+        <label for="app-linkedin" class="block text-xs font-medium text-ink-700 mb-1">
+          <span data-lang="en">LinkedIn Profile / Portfolio URL</span>
+          <span data-lang="hi" class="font-hindi">लिंक्डइन / पोर्टफोलियो लिंक</span>
+        </label>
         <input
           id="app-linkedin"
           type="url"
@@ -164,7 +190,10 @@ import { servicesData } from '../data/websiteData';
       </div>
 
       <div>
-        <label class="block text-xs font-medium text-ink-700 mb-1">Upload Resume (PDF, DOCX) *</label>
+        <label class="block text-xs font-medium text-ink-700 mb-1">
+          <span data-lang="en">Upload Resume (PDF, DOCX) *</span>
+          <span data-lang="hi" class="font-hindi">रिज्यूमे अपलोड करें (PDF, DOCX) *</span>
+        </label>
         <div class="border border-dashed border-cream-400 hover:border-sage-500 rounded-lg p-3 text-center bg-cream-50 cursor-pointer transition">
           <input
             type="file"
@@ -175,13 +204,19 @@ import { servicesData } from '../data/websiteData';
           />
           <label for="resume-input" class="cursor-pointer flex flex-col items-center">
             <i data-lucide="upload" class="w-5 h-5 text-sage-700 mb-1"></i>
-            <span id="resume-file-name" class="text-xs text-ink-600 font-medium">Click to attach CV (Max 10MB)</span>
+            <span id="resume-file-name" class="text-xs text-ink-600 font-medium">
+              <span data-lang="en">Click to attach CV (Max 10MB)</span>
+              <span data-lang="hi" class="font-hindi">रिज्यूमे संलग्न करने के लिए क्लिक करें (अधिकतम 10MB)</span>
+            </span>
           </label>
         </div>
       </div>
 
       <div>
-        <label for="app-note" class="block text-xs font-medium text-ink-700 mb-1">Brief Note / Past Campaign Experience</label>
+        <label for="app-note" class="block text-xs font-medium text-ink-700 mb-1">
+          <span data-lang="en">Brief Note / Past Campaign Experience</span>
+          <span data-lang="hi" class="font-hindi">संक्षिप्त नोट / पूर्व अभियान अनुभव</span>
+        </label>
         <textarea
           id="app-note"
           rows="2"
@@ -195,7 +230,8 @@ import { servicesData } from '../data/websiteData';
         id="apply-submit-btn"
         class="w-full py-3 rounded-lg bg-deepnavy-850 hover:bg-deepnavy-900 text-white font-medium text-xs tracking-wider uppercase transition shadow-sm"
       >
-        Submit Application
+        <span data-lang="en">Submit Application</span>
+        <span data-lang="hi" class="font-hindi">आवेदन सबमिट करें</span>
       </button>
 
     </form>
@@ -247,17 +283,23 @@ import { servicesData } from '../data/websiteData';
   const closeCapBtn = document.getElementById('close-cap-modal-btn');
   const capCta = document.getElementById('cap-modal-cta');
 
+  if (capCta && document.getElementById('v2-contact')) {
+    capCta.setAttribute('href', '#v2-contact');
+  }
+
   function openCapabilityModalById(id) {
     const service = (window.__KRAC_SERVICES__ || []).find(s => s.id === id);
     if (!service) return;
 
-    document.getElementById('cap-modal-num').innerText = 'CAPABILITY ' + service.num;
-    document.getElementById('cap-modal-title').innerText = service.title;
-    document.getElementById('cap-modal-desc').innerText = service.details;
+    const isHi = document.body.classList.contains('lang-hi');
+    document.getElementById('cap-modal-num').innerText = (isHi ? 'क्षमता ' : 'CAPABILITY ') + service.num;
+    document.getElementById('cap-modal-title').innerText = isHi && service.titleHi ? service.titleHi : service.title;
+    document.getElementById('cap-modal-desc').innerText = isHi && service.detailsHi ? service.detailsHi : service.details;
 
     const list = document.getElementById('cap-modal-list');
     list.innerHTML = '';
-    service.deliverables.forEach(item => {
+    const items = (isHi && service.deliverablesHi) ? service.deliverablesHi : service.deliverables;
+    items.forEach(item => {
       const li = document.createElement('li');
       li.className = 'flex items-start gap-2.5';
       li.innerHTML = `<span class="text-sage-700 font-bold shrink-0 mt-0.5">•</span><span class="leading-relaxed">${item}</span>`;
@@ -318,8 +360,9 @@ import { servicesData } from '../data/websiteData';
 
   document.querySelectorAll('.open-apply-modal-btn').forEach(btn => {
     btn.addEventListener('click', () => {
-      const title = btn.getAttribute('data-role-title') || 'General Role';
-      const dept = btn.getAttribute('data-role-dept') || 'Strategy';
+      const isHi = document.body.classList.contains('lang-hi');
+      const title = (isHi && btn.getAttribute('data-role-title-hi')) || btn.getAttribute('data-role-title') || 'General Role';
+      const dept = (isHi && btn.getAttribute('data-role-dept-hi')) || btn.getAttribute('data-role-dept') || 'Strategy';
       openApplyModal(title, dept);
     });
   });
@@ -327,29 +370,33 @@ import { servicesData } from '../data/websiteData';
   resumeInput?.addEventListener('change', function() {
     if (this.files && this.files[0]) {
       if (resumeFileName) {
-        resumeFileName.innerText = 'Attached: ' + this.files[0].name;
+        const isHi = document.body.classList.contains('lang-hi');
+        resumeFileName.innerText = (isHi ? 'संलग्न: ' : 'Attached: ') + this.files[0].name;
       }
     }
   });
 
   applyForm?.addEventListener('submit', (e) => {
     e.preventDefault();
+    const isHi = document.body.classList.contains('lang-hi');
     if (applySubmitBtn) {
-      applySubmitBtn.innerText = 'Submitting Profile...';
+      applySubmitBtn.innerText = isHi ? 'प्रोफाइल भेजा जा रहा है...' : 'Submitting Profile...';
       applySubmitBtn.setAttribute('disabled', 'true');
     }
 
     setTimeout(() => {
       closeApplyModal();
       applyForm.reset();
-      if (resumeFileName) resumeFileName.innerText = 'Click to attach CV (Max 10MB)';
+      if (resumeFileName) {
+        resumeFileName.innerHTML = '<span data-lang="en">Click to attach CV (Max 10MB)</span><span data-lang="hi" class="font-hindi">रिज्यूमे संलग्न करने के लिए क्लिक करें (अधिकतम 10MB)</span>';
+      }
       if (applySubmitBtn) {
-        applySubmitBtn.innerText = 'Submit Application';
+        applySubmitBtn.innerHTML = '<span data-lang="en">Submit Application</span><span data-lang="hi" class="font-hindi">आवेदन सबमिट करें</span>';
         applySubmitBtn.removeAttribute('disabled');
       }
       window.showKracToast(
-        'Application Logged',
-        'Your profile has been forwarded directly to Careers@krac.co.in.'
+        isHi ? 'आवेदन दर्ज किया गया' : 'Application Logged',
+        isHi ? 'आपका विवरण Careers@krac.co.in पर भेज दिया गया है।' : 'Your profile has been forwarded directly to Careers@krac.co.in.'
       );
     }, 800);
   });
@@ -370,4 +417,3 @@ import { servicesData } from '../data/websiteData';
     if (e.target === applyModal) closeApplyModal();
   });
 </script>
-

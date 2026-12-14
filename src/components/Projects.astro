@@ -1,5 +1,12 @@
 ---
 import { projectsData } from '../data/websiteData';
+
+const categoryStyles: Record<string, { bar: string; width: string; icon: string }> = {
+  surveys: { bar: 'bg-sage-700', width: '92%', icon: 'clipboard-check' },
+  data: { bar: 'bg-deepnavy-850', width: '96%', icon: 'bar-chart-3' },
+  manpower: { bar: 'bg-sage-500', width: '88%', icon: 'users' },
+  campaign: { bar: 'bg-deepnavy-700', width: '94%', icon: 'radio' }
+};
 ---
 
 <section id="projects" class="py-16 sm:py-24 md:py-28 bg-[#F4F4EE]/60">
@@ -27,7 +34,7 @@ import { projectsData } from '../data/websiteData';
         </p>
       </div>
 
-      <!-- Filter Pill Tabs (Responsive wrap on mobile, pill row on tablet+) -->
+      <!-- Filter Pill Tabs -->
       <div class="flex items-center gap-1.5 p-1 bg-white border border-cream-300 rounded-lg overflow-x-auto no-scrollbar max-w-full shrink-0 shadow-2xs">
         <button
           type="button"
@@ -69,39 +76,54 @@ import { projectsData } from '../data/websiteData';
 
     <!-- Projects Grid -->
     <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
-      {projectsData.map((project) => (
-        <div
-          class="proj-card card-clean rounded-xl p-5 sm:p-6 bg-white flex flex-col justify-between"
-          data-category={project.category}
-        >
-          <div>
-            <div class="flex items-center justify-between text-[11px] font-mono text-ink-500 mb-3 gap-2">
-              <span class="text-sage-700 font-semibold uppercase truncate">
-                {project.categoryLabel}
-              </span>
-              <span class="px-2 py-0.5 rounded bg-cream-100 border border-cream-200 text-ink-600 text-[10px] shrink-0">
-                {project.scope}
-              </span>
+      {projectsData.map((project) => {
+        const style = categoryStyles[project.category] || categoryStyles.surveys;
+        return (
+          <div
+            class="proj-card card-clean rounded-2xl p-5 sm:p-6 bg-white flex flex-col justify-between group relative overflow-hidden"
+            data-category={project.category}
+          >
+            <div>
+              <div class="flex items-center justify-between text-[11px] font-mono text-ink-500 mb-3.5 gap-2">
+                <div class="flex items-center gap-2 min-w-0">
+                  <span class="w-7 h-7 rounded-lg bg-sage-50 border border-sage-200/80 text-sage-800 flex items-center justify-center shrink-0">
+                    <i data-lucide={style.icon} class="w-3.5 h-3.5"></i>
+                  </span>
+                  <span class="text-sage-700 font-semibold uppercase truncate">
+                    {project.categoryLabel}
+                  </span>
+                </div>
+                <span class="px-2 py-0.5 rounded bg-cream-100 border border-cream-200 text-ink-600 text-[10px] shrink-0">
+                  {project.scope}
+                </span>
+              </div>
+
+              <h3 class="font-serif text-lg sm:text-xl text-ink-900 mb-2 font-medium leading-snug">
+                {project.title}
+              </h3>
+
+              <p class="text-xs text-ink-600 leading-relaxed font-light mb-4">
+                {project.description}
+              </p>
             </div>
 
-            <h3 class="font-serif text-lg sm:text-xl text-ink-900 mb-2 font-medium leading-snug">
-              {project.title}
-            </h3>
+            <div class="space-y-2.5 pt-3 border-t border-cream-200">
+              <!-- Visual Impact Meter -->
+              <div class="w-full h-1.5 bg-cream-200 rounded-full overflow-hidden">
+                <div class={`h-full rounded-full ${style.bar}`} style={`width: ${style.width}`}></div>
+              </div>
 
-            <p class="text-xs text-ink-600 leading-relaxed font-light mb-4">
-              {project.description}
-            </p>
+              <div class="text-xs font-mono text-ink-500 flex items-center justify-between">
+                <span class="text-ink-800 font-semibold truncate mr-2">{project.metric}</span>
+                <span class="inline-flex items-center gap-1 text-sage-800 font-semibold text-[11px] bg-sage-50 px-2 py-0.5 rounded border border-sage-200 shrink-0">
+                  <span class="w-1.5 h-1.5 rounded-full bg-sage-500"></span>
+                  {project.status}
+                </span>
+              </div>
+            </div>
           </div>
-
-          <div class="pt-3 border-t border-cream-200 text-xs font-mono text-ink-500 flex items-center justify-between">
-            <span class="text-ink-700 font-medium truncate mr-2">{project.metric}</span>
-            <span class="inline-flex items-center gap-1 text-sage-800 font-semibold text-[11px] bg-sage-50 px-2 py-0.5 rounded border border-sage-200 shrink-0">
-              <span class="w-1.5 h-1.5 rounded-full bg-sage-600"></span>
-              {project.status}
-            </span>
-          </div>
-        </div>
-      ))}
+        );
+      })}
     </div>
 
   </div>
@@ -139,4 +161,3 @@ import { projectsData } from '../data/websiteData';
     });
   });
 </script>
-
